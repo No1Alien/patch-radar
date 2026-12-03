@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1180" viewBox="0 0 840 1180">
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 L 3.4 6 z" fill="#111111" />
+    </marker>
+    <style>
+      .shape { fill: #ffffff; stroke: #111111; stroke-width: 2.2; stroke-linejoin: round; }
+      .dashed { fill: #ffffff; stroke: #111111; stroke-width: 2.2; stroke-dasharray: 7 5; stroke-linejoin: round; }
+      .db { fill: #f7f8fa; stroke: #111111; stroke-width: 2.2; stroke-linejoin: round; }
+      .line { fill: none; stroke: #111111; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+      .label { font-family: "DejaVu Sans", "Liberation Sans", Arial, sans-serif; font-size: 20px; fill: #111111; text-anchor: middle; dominant-baseline: middle; }
+      .sub { font-family: "DejaVu Sans", "Liberation Sans", Arial, sans-serif; font-size: 15.5px; fill: #444444; text-anchor: middle; dominant-baseline: middle; }
+      .edge-label { font-family: "DejaVu Sans", "Liberation Sans", Arial, sans-serif; font-size: 16px; fill: #111111; text-anchor: middle; dominant-baseline: middle; }
+      .edge-bg { fill: #ffffff; }
+    </style>
+  </defs>
+
+  <!-- White background -->
+  <rect x="0" y="0" width="840" height="1180" fill="#ffffff" />
+
+  <!-- ==================== NODES (Center x=440) ==================== -->
+
+  <!-- 1. Timer (Start - rounded rectangle) -->
+  <rect class="shape" x="305" y="34" width="270" height="82" rx="18" ry="18" />
+  <text class="label" x="440" y="64">Timer</text>
+  <text class="sub" x="440" y="92">(e.g. every 10 min)</text>
+
+  <!-- 2. Fetch New CVEs (Input - parallelogram) -->
+  <polygon class="shape" points="325,168 575,168 555,244 305,244" />
+  <text class="label" x="440" y="206">Fetch New CVEs</text>
+
+  <!-- 3. Match Local Software? (Decision - diamond) -->
+  <polygon class="shape" points="440,296 600,372 440,448 280,372" />
+  <text class="label" x="440" y="359">Match Local</text>
+  <text class="label" x="440" y="388">Software?</text>
+
+  <!-- Left Cylinder A: MongoDB (SBOMs) centered at y=372 -->
+  <g transform="translate(46, 326)">
+    <path class="db" d="M 0,14 L 0,78 A 74,14 0 0,0 148,78 L 148,14" />
+    <ellipse class="db" cx="74" cy="14" rx="74" ry="14" />
+    <text class="label" x="74" y="48" style="font-size:18px;">MongoDB</text>
+    <text class="sub" x="74" y="72" style="font-size:15px;">(SBOMs)</text>
+  </g>
+
+  <!-- 4. Verify Version & Generate Report (Process - rectangle) -->
+  <rect class="shape" x="285" y="512" width="310" height="82" rx="6" ry="6" />
+  <text class="label" x="440" y="541">Verify Version &amp;</text>
+  <text class="label" x="440" y="569">Generate Report</text>
+
+  <!-- 5. Save Report (Process - rectangle) -->
+  <rect class="shape" x="305" y="644" width="270" height="78" rx="6" ry="6" />
+  <text class="label" x="440" y="672">Save Report</text>
+  <text class="sub" x="440" y="698">(visible in Frontend)</text>
+
+  <!-- Left Cylinder B: MongoDB (Reports) centered at y=683 -->
+  <g transform="translate(46, 637)">
+    <path class="db" d="M 0,14 L 0,78 A 74,14 0 0,0 148,78 L 148,14" />
+    <ellipse class="db" cx="74" cy="14" rx="74" ry="14" />
+    <text class="label" x="74" y="48" style="font-size:18px;">MongoDB</text>
+    <text class="sub" x="74" y="72" style="font-size:15px;">(Reports)</text>
+  </g>
+
+  <!-- 6. is_critical? (Decision - diamond) -->
+  <polygon class="shape" points="440,774 585,838 440,902 295,838" />
+  <text class="label" x="440" y="838">is_critical?</text>
+
+  <!-- 7. Send Alert / Email (Optional process - dashed rectangle) -->
+  <rect class="dashed" x="305" y="962" width="270" height="72" rx="6" ry="6" />
+  <text class="label" x="440" y="988">Send Alert / Email</text>
+  <text class="sub" x="440" y="1012">(optional)</text>
+
+  <!-- 8. End (Terminator - rounded rectangle) -->
+  <rect class="shape" x="330" y="1084" width="220" height="62" rx="18" ry="18" />
+  <text class="label" x="440" y="1115">End</text>
+
+  <!-- ==================== CONNECTORS ==================== -->
+
+  <!-- Timer -> Fetch New CVEs -->
+  <line class="line" x1="440" y1="116" x2="440" y2="165" marker-end="url(#arrow)" />
+
+  <!-- Fetch New CVEs -> Match Local Software? -->
+  <line class="line" x1="440" y1="244" x2="440" y2="293" marker-end="url(#arrow)" />
+
+  <!-- MongoDB (SBOMs) -> Match Local Software? -->
+  <line class="line" x1="194" y1="372" x2="277" y2="372" marker-end="url(#arrow)" />
+
+  <!-- Match Local Software? -> Verify Version & Generate Report (True) -->
+  <line class="line" x1="440" y1="448" x2="440" y2="509" marker-end="url(#arrow)" />
+  <rect class="edge-bg" x="415" y="466" width="50" height="22" />
+  <text class="edge-label" x="440" y="477">True</text>
+
+  <!-- Verify Version & Generate Report -> Save Report -->
+  <line class="line" x1="440" y1="594" x2="440" y2="641" marker-end="url(#arrow)" />
+
+  <!-- Save Report -> MongoDB (Reports) -->
+  <line class="line" x1="305" y1="683" x2="197" y2="683" marker-end="url(#arrow)" />
+
+  <!-- Save Report -> is_critical? -->
+  <line class="line" x1="440" y1="722" x2="440" y2="771" marker-end="url(#arrow)" />
+
+  <!-- is_critical? -> Send Alert / Email (True) -->
+  <line class="line" x1="440" y1="902" x2="440" y2="959" marker-end="url(#arrow)" />
+  <rect class="edge-bg" x="415" y="918" width="50" height="22" />
+  <text class="edge-label" x="440" y="929">True</text>
+
+  <!-- Send Alert / Email -> End -->
+  <line class="line" x1="440" y1="1034" x2="440" y2="1081" marker-end="url(#arrow)" />
+
+  <!-- Right-side False rail: Match Local Software? (False) -> End -->
+  <polyline class="line" points="600,372 752,372 752,1115 553,1115" marker-end="url(#arrow)" />
+  <rect class="edge-bg" x="646" y="361" width="58" height="22" />
+  <text class="edge-label" x="675" y="372">False</text>
+
+  <!-- Right-side False branch: is_critical? (False) -> joins rail to End -->
+  <polyline class="line" points="585,838 752,838" />
+  <rect class="edge-bg" x="640" y="827" width="58" height="22" />
+  <text class="edge-label" x="669" y="838">False</text>
+</svg>

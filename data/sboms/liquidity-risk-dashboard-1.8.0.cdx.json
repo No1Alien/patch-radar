@@ -1,0 +1,611 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:9ff3e287-f964-56af-a993-452d1ac0ebc0",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T11:00:56.104Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "liquidity-risk-dashboard@1.8.0",
+      "name": "liquidity-risk-dashboard",
+      "version": "1.8.0",
+      "supplier": {
+        "name": "Fiktive Musterbank AG",
+        "url": [
+          "https://www.musterbank.example"
+        ],
+        "contact": [
+          {
+            "name": "Felix Probe",
+            "email": "liquidity-risk@musterbank.example",
+            "phone": "+49 30 0000000"
+          }
+        ]
+      },
+      "author": "Felix Probe",
+      "publisher": "Fiktive Musterbank AG",
+      "description": "liquidity-risk-dashboard (Team Liquiditätsrisiko) der Fiktive Musterbank AG – fiktive Testdaten.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.musterbank.example/produkte/liquidity-risk"
+        },
+        {
+          "type": "vcs",
+          "url": "https://git.musterbank.example/liquidity-risk"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://jira.musterbank.example/projects/LIQUIDITY-RISK"
+        },
+        {
+          "type": "security-contact",
+          "url": "mailto:security@musterbank.example"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:data-origin",
+          "value": "fictional-test-data"
+        },
+        {
+          "name": "cgi:business-process:rank",
+          "value": "4"
+        },
+        {
+          "name": "cgi:business-process:name",
+          "value": "Risk Management"
+        },
+        {
+          "name": "cgi:business-process:description",
+          "value": "Managing credit, market, liquidity, operational, interest-rate and other financial risks."
+        },
+        {
+          "name": "cgi:maintenance-window",
+          "value": "Any weekday 07:00-08:00 Europe/Berlin"
+        },
+        {
+          "name": "cgi:responsible-team",
+          "value": "Team Liquiditätsrisiko"
+        },
+        {
+          "name": "cgi:responsible-team:contact",
+          "value": "liquidity-risk@musterbank.example"
+        },
+        {
+          "name": "cgi:internet-reachability",
+          "value": "false"
+        },
+        {
+          "name": "cgi:internet-reachability:scope",
+          "value": "Internal"
+        },
+        {
+          "name": "cgi:environment",
+          "value": "development"
+        },
+        {
+          "name": "cgi:last-patch-date",
+          "value": "2026-11-20"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "Felix Probe",
+        "email": "liquidity-risk@musterbank.example",
+        "phone": "+49 30 0000000"
+      }
+    ],
+    "manufacture": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Felix Probe",
+          "email": "liquidity-risk@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Felix Probe",
+          "email": "liquidity-risk@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "tools": [
+      {
+        "vendor": "sbom-enrich",
+        "name": "enrich.py",
+        "version": "1.0"
+      }
+    ],
+    "properties": [
+      {
+        "name": "sbom:data-origin",
+        "value": "fictional-test-data"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/react@18.2.0",
+      "name": "react",
+      "version": "18.2.0",
+      "purl": "pkg:npm/react@18.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:facebook:react:18.2.0:*:*:*:*:*:*:*",
+      "publisher": "gnoff",
+      "description": "React is a JavaScript library for building user interfaces.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://reactjs.org/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/facebook/react"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/facebook/react/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/react/18.2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/react-dom@18.2.0",
+      "name": "react-dom",
+      "version": "18.2.0",
+      "purl": "pkg:npm/react-dom@18.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:facebook:react_dom:18.2.0:*:*:*:*:*:*:*",
+      "publisher": "gnoff",
+      "description": "React package for working with the DOM.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://reactjs.org/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/facebook/react"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/facebook/react/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/react-dom/18.2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/redux@4.2.1",
+      "name": "redux",
+      "version": "4.2.1",
+      "purl": "pkg:npm/redux@4.2.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "publisher": "acemarke",
+      "description": "Predictable state container for JavaScript apps",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://redux.js.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/reduxjs/redux"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/reduxjs/redux/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/redux/4.2.1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/chart.js@4.3.0",
+      "name": "chart.js",
+      "version": "4.3.0",
+      "purl": "pkg:npm/chart.js@4.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "publisher": "chartjs-ci",
+      "description": "Simple HTML5 charts using the canvas element.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.chartjs.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/chartjs/Chart.js"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/chartjs/Chart.js/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/chart.js/4.3.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/axios@1.4.0",
+      "name": "axios",
+      "version": "1.4.0",
+      "purl": "pkg:npm/axios@1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:axios:axios:1.4.0:*:*:*:*:*:*:*",
+      "author": "Matt Zabriskie",
+      "publisher": "jasonsaayman",
+      "description": "Promise based HTTP client for the browser and node.js",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://axios-http.com"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/axios/axios"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/axios/axios/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/axios/1.4.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/dayjs@1.11.9",
+      "name": "dayjs",
+      "version": "1.11.9",
+      "purl": "pkg:npm/dayjs@1.11.9",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "iamkun",
+      "publisher": "iamkun",
+      "description": "2KB immutable date time library alternative to Moment.js with the same modern API",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://day.js.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/iamkun/dayjs"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/iamkun/dayjs/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/dayjs/1.11.9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/date-fns@2.30.0",
+      "name": "date-fns",
+      "version": "2.30.0",
+      "purl": "pkg:npm/date-fns@2.30.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "publisher": "kossnocorp",
+      "description": "Modern JavaScript date utility library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/date-fns/date-fns#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/date-fns/date-fns"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/date-fns/date-fns/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/date-fns/2.30.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/typescript@5.1.6",
+      "name": "typescript",
+      "version": "5.1.6",
+      "purl": "pkg:npm/typescript@5.1.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "author": "Microsoft Corp.",
+      "publisher": "typescript-bot",
+      "description": "TypeScript is a language for application scale JavaScript development",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.typescriptlang.org/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/Microsoft/TypeScript"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Microsoft/TypeScript/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/typescript/5.1.6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/rxjs@7.8.1",
+      "name": "rxjs",
+      "version": "7.8.1",
+      "purl": "pkg:npm/rxjs@7.8.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "author": "Ben Lesh",
+      "publisher": "blesh",
+      "description": "Reactive Extensions for modern JavaScript",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://rxjs.dev"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/reactivex/rxjs"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/ReactiveX/RxJS/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/rxjs/7.8.1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/follow-redirects@1.15.2",
+      "name": "follow-redirects",
+      "version": "1.15.2",
+      "purl": "pkg:npm/follow-redirects@1.15.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Ruben Verborgh",
+      "publisher": "rubenverborgh",
+      "description": "HTTP and HTTPS modules that follow redirects.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/follow-redirects/follow-redirects"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/follow-redirects/follow-redirects"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/follow-redirects/follow-redirects/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/follow-redirects/1.15.2"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "liquidity-risk-dashboard@1.8.0",
+      "dependsOn": [
+        "pkg:npm/react@18.2.0",
+        "pkg:npm/react-dom@18.2.0",
+        "pkg:npm/redux@4.2.1",
+        "pkg:npm/chart.js@4.3.0",
+        "pkg:npm/axios@1.4.0",
+        "pkg:npm/dayjs@1.11.9",
+        "pkg:npm/date-fns@2.30.0",
+        "pkg:npm/typescript@5.1.6",
+        "pkg:npm/rxjs@7.8.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/react@18.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/react-dom@18.2.0",
+      "dependsOn": [
+        "pkg:npm/react@18.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/redux@4.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/chart.js@4.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/axios@1.4.0",
+      "dependsOn": [
+        "pkg:npm/follow-redirects@1.15.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/dayjs@1.11.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/date-fns@2.30.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/typescript@5.1.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/rxjs@7.8.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/follow-redirects@1.15.2",
+      "dependsOn": []
+    }
+  ]
+}

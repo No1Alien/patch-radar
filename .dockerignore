@@ -1,0 +1,12 @@
+.git/
+.venv/
+.env
+.cve_cache/
+__pycache__/
+*.py[cod]
+output/
+output.json
+cve.json
+matches.json
+tests/
+README.md

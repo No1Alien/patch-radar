@@ -1,0 +1,1008 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:f753116f-a6c3-5473-b885-ff53deaa3981",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T11:02:20.260Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "siem-log-collector@3.3.3",
+      "name": "siem-log-collector",
+      "version": "3.3.3",
+      "supplier": {
+        "name": "Fiktive Musterbank AG",
+        "url": [
+          "https://www.musterbank.example"
+        ],
+        "contact": [
+          {
+            "name": "Daniel Fiktiv",
+            "email": "siem@musterbank.example",
+            "phone": "+49 30 0000000"
+          }
+        ]
+      },
+      "author": "Daniel Fiktiv",
+      "publisher": "Fiktive Musterbank AG",
+      "description": "siem-log-collector (Team Security Operations) der Fiktive Musterbank AG – fiktive Testdaten.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.musterbank.example/produkte/siem"
+        },
+        {
+          "type": "vcs",
+          "url": "https://git.musterbank.example/siem"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://jira.musterbank.example/projects/SIEM"
+        },
+        {
+          "type": "security-contact",
+          "url": "mailto:security@musterbank.example"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:data-origin",
+          "value": "fictional-test-data"
+        },
+        {
+          "name": "cgi:business-process:rank",
+          "value": "10"
+        },
+        {
+          "name": "cgi:business-process:name",
+          "value": "IT & Cybersecurity Operations"
+        },
+        {
+          "name": "cgi:business-process:description",
+          "value": "Maintaining banking systems, infrastructure, data integrity, access controls, cybersecurity and business continuity."
+        },
+        {
+          "name": "cgi:maintenance-window",
+          "value": "Sunday 04:00-05:00 Europe/Berlin"
+        },
+        {
+          "name": "cgi:responsible-team",
+          "value": "Team Security Operations"
+        },
+        {
+          "name": "cgi:responsible-team:contact",
+          "value": "siem@musterbank.example"
+        },
+        {
+          "name": "cgi:internet-reachability",
+          "value": "false"
+        },
+        {
+          "name": "cgi:internet-reachability:scope",
+          "value": "Internal"
+        },
+        {
+          "name": "cgi:environment",
+          "value": "production"
+        },
+        {
+          "name": "cgi:last-patch-date",
+          "value": "2026-11-24"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "Daniel Fiktiv",
+        "email": "siem@musterbank.example",
+        "phone": "+49 30 0000000"
+      }
+    ],
+    "manufacture": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Daniel Fiktiv",
+          "email": "siem@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Daniel Fiktiv",
+          "email": "siem@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "tools": [
+      {
+        "vendor": "sbom-enrich",
+        "name": "enrich.py",
+        "version": "1.0"
+      }
+    ],
+    "properties": [
+      {
+        "name": "sbom:data-origin",
+        "value": "fictional-test-data"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.kafka/kafka-clients@3.5.1",
+      "name": "kafka-clients",
+      "version": "3.5.1",
+      "purl": "pkg:maven/org.apache.kafka/kafka-clients@3.5.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.apache.kafka",
+      "cpe": "cpe:2.3:a:apache:kafka:3.5.1:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://kafka.apache.org"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.apache.kafka:kafka-clients:3.5.1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-handler@4.1.94.Final",
+      "name": "netty-handler",
+      "version": "4.1.94.Final",
+      "purl": "pkg:maven/io.netty/netty-handler@4.1.94.Final",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "io.netty",
+      "cpe": "cpe:2.3:a:netty:netty:4.1.94.Final:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "The Netty Project",
+        "url": [
+          "https://netty.io/"
+        ],
+        "contact": [
+          {
+            "name": "The Netty Project Contributors"
+          }
+        ]
+      },
+      "author": "The Netty Project Contributors",
+      "publisher": "The Netty Project",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://netty.io/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/netty/netty"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "io.netty:netty-handler:4.1.94.Final; io.netty:netty-parent:4.1.94.Final; org.sonatype.oss:oss-parent:9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+      "name": "jackson-databind",
+      "version": "2.15.2",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.fasterxml.jackson.core",
+      "cpe": "cpe:2.3:a:fasterxml:jackson-databind:2.15.2:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "FasterXML",
+        "url": [
+          "http://fasterxml.com/"
+        ],
+        "contact": [
+          {
+            "name": "Tatu Saloranta"
+          }
+        ]
+      },
+      "author": "Tatu Saloranta",
+      "publisher": "FasterXML",
+      "description": "General data-binding functionality for Jackson: works on core streaming API",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/FasterXML/jackson-databind"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/FasterXML/${project.artifactId}/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.fasterxml.jackson.core:jackson-databind:2.15.2; com.fasterxml.jackson:jackson-base:2.15.2; com.fasterxml.jackson:jackson-bom:2.15.2; com.fasterxml.jackson:jackson-parent:2.15; com.fasterxml:oss-parent:50"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.20.0",
+      "name": "log4j-core",
+      "version": "2.20.0",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.20.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.apache.logging.log4j",
+      "cpe": "cpe:2.3:a:apache:log4j:2.20.0:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "The Apache Software Foundation",
+        "url": [
+          "https://www.apache.org/"
+        ],
+        "contact": [
+          {
+            "name": "Ralph Goers"
+          },
+          {
+            "name": "Gary Gregory"
+          },
+          {
+            "name": "Scott Deboy"
+          },
+          {
+            "name": "Remko Popma"
+          },
+          {
+            "name": "Nick Williams"
+          },
+          {
+            "name": "Matt Sicker"
+          },
+          {
+            "name": "Bruce Brouwer"
+          },
+          {
+            "name": "Raman Gupta"
+          },
+          {
+            "name": "Mikael Ståldal"
+          },
+          {
+            "name": "Carter Kozak"
+          },
+          {
+            "name": "Volkan Yazıcı"
+          },
+          {
+            "name": "Ron Grabowski"
+          },
+          {
+            "name": "Piotr P. Karwasz"
+          },
+          {
+            "name": "Christian Grobmeier"
+          }
+        ]
+      },
+      "author": "Ralph Goers, Gary Gregory, Scott Deboy, Remko Popma, Nick Williams, Matt Sicker, Bruce Brouwer, Raman Gupta, Mikael Ståldal, Carter Kozak, Volkan Yazıcı, Ron Grabowski, Piotr P. Karwasz, Christian Grobmeier",
+      "publisher": "The Apache Software Foundation",
+      "description": "The Apache Log4j Implementation",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://logging.apache.org/log4j/2.x/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/apache/logging-log4j2"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/apache/logging-log4j2/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.apache.logging.log4j:log4j-core:2.20.0; org.apache.logging.log4j:log4j:2.20.0; org.apache.logging:logging-parent:7; org.apache:apache:27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.yaml/snakeyaml@2.0",
+      "name": "snakeyaml",
+      "version": "2.0",
+      "purl": "pkg:maven/org.yaml/snakeyaml@2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.yaml",
+      "cpe": "cpe:2.3:a:snakeyaml_project:snakeyaml:2.0:*:*:*:*:*:*:*",
+      "author": "Andrey Somov, Alexander Maslov",
+      "description": "YAML 1.1 parser and emitter for Java",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://bitbucket.org/snakeyaml/snakeyaml"
+        },
+        {
+          "type": "vcs",
+          "url": "https://bitbucket.org/snakeyaml/snakeyaml/src"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://bitbucket.org/snakeyaml/snakeyaml/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.yaml:snakeyaml:2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/guava@32.1.2-jre",
+      "name": "guava",
+      "version": "32.1.2-jre",
+      "purl": "pkg:maven/com.google.guava/guava@32.1.2-jre",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.google.guava",
+      "cpe": "cpe:2.3:a:google:guava:32.1.2-jre:*:*:*:*:*:*:*",
+      "author": "Kevin Bourrillion",
+      "description": "Guava is a suite of core and expanded libraries that include utility classes, Google's collections, I/O classes, and much more.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/guava"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/guava"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/google/guava/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.google.guava:guava:32.1.2-jre; com.google.guava:guava-parent:32.1.2-jre"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-io/commons-io@2.13.0",
+      "name": "commons-io",
+      "version": "2.13.0",
+      "purl": "pkg:maven/commons-io/commons-io@2.13.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "commons-io",
+      "supplier": {
+        "name": "The Apache Software Foundation",
+        "url": [
+          "https://www.apache.org/"
+        ],
+        "contact": [
+          {
+            "name": "Scott Sanders"
+          },
+          {
+            "name": "dIon Gillard"
+          },
+          {
+            "name": "Nicola Ken Barozzi"
+          },
+          {
+            "name": "Henri Yandell"
+          },
+          {
+            "name": "Stephen Colebourne"
+          },
+          {
+            "name": "Jeremias Maerki"
+          },
+          {
+            "name": "Matthew Hawthorne"
+          },
+          {
+            "name": "Martin Cooper"
+          },
+          {
+            "name": "Rob Oxspring"
+          },
+          {
+            "name": "Jochen Wiedmann"
+          },
+          {
+            "name": "Niall Pemberton"
+          },
+          {
+            "name": "Jukka Zitting"
+          },
+          {
+            "name": "Gary Gregory"
+          },
+          {
+            "name": "Kristian Rosenvold"
+          }
+        ]
+      },
+      "author": "Scott Sanders, dIon Gillard, Nicola Ken Barozzi, Henri Yandell, Stephen Colebourne, Jeremias Maerki, Matthew Hawthorne, Martin Cooper, Rob Oxspring, Jochen Wiedmann, Niall Pemberton, Jukka Zitting, Gary Gregory, Kristian Rosenvold",
+      "publisher": "The Apache Software Foundation",
+      "description": "The Apache Commons IO library contains utility classes, stream implementations, file filters, file comparators, endian transformation classes, and much more.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://commons.apache.org/proper/commons-io/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://gitbox.apache.org/repos/asf?p=commons-io"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://issues.apache.org/jira/browse/IO"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "commons-io:commons-io:2.13.0; org.apache.commons:commons-parent:58; org.apache:apache:29"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/redis.clients/jedis@4.4.3",
+      "name": "jedis",
+      "version": "4.4.3",
+      "purl": "pkg:maven/redis.clients/jedis@4.4.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "group": "redis.clients",
+      "cpe": "cpe:2.3:a:redislabs:jedis:4.4.3:*:*:*:*:*:*:*",
+      "description": "Jedis is a blazingly small and sane Redis java client.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/redis/jedis"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/redis/jedis"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "http://github.com/redis/jedis/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "redis.clients:jedis:4.4.3; org.sonatype.oss:oss-parent:7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.squareup.okhttp3/okhttp@4.11.0",
+      "name": "okhttp",
+      "version": "4.11.0",
+      "purl": "pkg:maven/com.squareup.okhttp3/okhttp@4.11.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.squareup.okhttp3",
+      "cpe": "cpe:2.3:a:squareup:okhttp:4.11.0:*:*:*:*:*:*:*",
+      "author": "Square, Inc.",
+      "description": "Square’s meticulous HTTP client for Java and Kotlin.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://square.github.io/okhttp/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/square/okhttp"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.squareup.okhttp3:okhttp:4.11.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "name": "slf4j-api",
+      "version": "2.0.7",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "group": "org.slf4j",
+      "supplier": {
+        "name": "QOS.ch",
+        "url": [
+          "http://www.qos.ch"
+        ],
+        "contact": [
+          {
+            "name": "Ceki Gulcu"
+          }
+        ]
+      },
+      "author": "Ceki Gulcu",
+      "publisher": "QOS.ch",
+      "description": "The slf4j API",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.slf4j.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/qos-ch/slf4j"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.slf4j:slf4j-api:2.0.7; org.slf4j:slf4j-parent:2.0.7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-common@4.1.94.Final",
+      "name": "netty-common",
+      "version": "4.1.94.Final",
+      "purl": "pkg:maven/io.netty/netty-common@4.1.94.Final",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "io.netty",
+      "cpe": "cpe:2.3:a:netty:netty:4.1.94.Final:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "The Netty Project",
+        "url": [
+          "https://netty.io/"
+        ],
+        "contact": [
+          {
+            "name": "The Netty Project Contributors"
+          }
+        ]
+      },
+      "author": "The Netty Project Contributors",
+      "publisher": "The Netty Project",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://netty.io/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/netty/netty"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "io.netty:netty-common:4.1.94.Final; io.netty:netty-parent:4.1.94.Final; org.sonatype.oss:oss-parent:9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+      "name": "jackson-annotations",
+      "version": "2.15.2",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.fasterxml.jackson.core",
+      "supplier": {
+        "name": "FasterXML",
+        "url": [
+          "http://fasterxml.com/"
+        ],
+        "contact": [
+          {
+            "name": "Tatu Saloranta"
+          }
+        ]
+      },
+      "author": "Tatu Saloranta",
+      "publisher": "FasterXML",
+      "description": "Core annotations used for value types, used by Jackson data binding package.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/FasterXML/jackson-annotations"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/FasterXML/${project.artifactId}/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.fasterxml.jackson.core:jackson-annotations:2.15.2; com.fasterxml.jackson:jackson-parent:2.15; com.fasterxml:oss-parent:50"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+      "name": "jackson-core",
+      "version": "2.15.2",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.fasterxml.jackson.core",
+      "supplier": {
+        "name": "FasterXML",
+        "url": [
+          "http://fasterxml.com/"
+        ],
+        "contact": [
+          {
+            "name": "Tatu Saloranta"
+          }
+        ]
+      },
+      "author": "Tatu Saloranta",
+      "publisher": "FasterXML",
+      "description": "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson-core"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/FasterXML/jackson-core"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/FasterXML/${project.artifactId}/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.fasterxml.jackson.core:jackson-core:2.15.2; com.fasterxml.jackson:jackson-base:2.15.2; com.fasterxml.jackson:jackson-bom:2.15.2; com.fasterxml.jackson:jackson-parent:2.15; com.fasterxml:oss-parent:50"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.20.0",
+      "name": "log4j-api",
+      "version": "2.20.0",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.20.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.apache.logging.log4j",
+      "cpe": "cpe:2.3:a:apache:log4j:2.20.0:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "The Apache Software Foundation",
+        "url": [
+          "https://www.apache.org/"
+        ],
+        "contact": [
+          {
+            "name": "Ralph Goers"
+          },
+          {
+            "name": "Gary Gregory"
+          },
+          {
+            "name": "Scott Deboy"
+          },
+          {
+            "name": "Remko Popma"
+          },
+          {
+            "name": "Nick Williams"
+          },
+          {
+            "name": "Matt Sicker"
+          },
+          {
+            "name": "Bruce Brouwer"
+          },
+          {
+            "name": "Raman Gupta"
+          },
+          {
+            "name": "Mikael Ståldal"
+          },
+          {
+            "name": "Carter Kozak"
+          },
+          {
+            "name": "Volkan Yazıcı"
+          },
+          {
+            "name": "Ron Grabowski"
+          },
+          {
+            "name": "Piotr P. Karwasz"
+          },
+          {
+            "name": "Christian Grobmeier"
+          }
+        ]
+      },
+      "author": "Ralph Goers, Gary Gregory, Scott Deboy, Remko Popma, Nick Williams, Matt Sicker, Bruce Brouwer, Raman Gupta, Mikael Ståldal, Carter Kozak, Volkan Yazıcı, Ron Grabowski, Piotr P. Karwasz, Christian Grobmeier",
+      "publisher": "The Apache Software Foundation",
+      "description": "The Apache Log4j API",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://logging.apache.org/log4j/2.x/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/apache/logging-log4j2"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/apache/logging-log4j2/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.apache.logging.log4j:log4j-api:2.20.0; org.apache.logging.log4j:log4j:2.20.0; org.apache.logging:logging-parent:7; org.apache:apache:27"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "siem-log-collector@3.3.3",
+      "dependsOn": [
+        "pkg:maven/org.apache.kafka/kafka-clients@3.5.1",
+        "pkg:maven/io.netty/netty-handler@4.1.94.Final",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+        "pkg:maven/org.apache.logging.log4j/log4j-core@2.20.0",
+        "pkg:maven/org.yaml/snakeyaml@2.0",
+        "pkg:maven/com.google.guava/guava@32.1.2-jre",
+        "pkg:maven/commons-io/commons-io@2.13.0",
+        "pkg:maven/redis.clients/jedis@4.4.3",
+        "pkg:maven/com.squareup.okhttp3/okhttp@4.11.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.kafka/kafka-clients@3.5.1",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-handler@4.1.94.Final",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-common@4.1.94.Final"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.20.0",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.20.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.yaml/snakeyaml@2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/guava@32.1.2-jre",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-io/commons-io@2.13.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/redis.clients/jedis@4.4.3",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.squareup.okhttp3/okhttp@4.11.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-common@4.1.94.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.20.0",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,941 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:0e3566b8-0e4a-5a0c-8a99-b3c3d01c89ae",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T11:01:52.208Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "mobile-banking-backend@4.9.0",
+      "name": "mobile-banking-backend",
+      "version": "4.9.0",
+      "supplier": {
+        "name": "Fiktive Musterbank AG",
+        "url": [
+          "https://www.musterbank.example"
+        ],
+        "contact": [
+          {
+            "name": "Lukas Muster",
+            "email": "mobile-banking@musterbank.example",
+            "phone": "+49 30 0000000"
+          }
+        ]
+      },
+      "author": "Lukas Muster",
+      "publisher": "Fiktive Musterbank AG",
+      "description": "mobile-banking-backend (Team Mobile Banking) der Fiktive Musterbank AG – fiktive Testdaten.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.musterbank.example/produkte/mobile-banking"
+        },
+        {
+          "type": "vcs",
+          "url": "https://git.musterbank.example/mobile-banking"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://jira.musterbank.example/projects/MOBILE-BANKING"
+        },
+        {
+          "type": "security-contact",
+          "url": "mailto:security@musterbank.example"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:data-origin",
+          "value": "fictional-test-data"
+        },
+        {
+          "name": "cgi:business-process:rank",
+          "value": "7"
+        },
+        {
+          "name": "cgi:business-process:name",
+          "value": "Customer Service & Relationship Management"
+        },
+        {
+          "name": "cgi:business-process:description",
+          "value": "Customer onboarding, complaints, account servicing, advisory, support and retention."
+        },
+        {
+          "name": "cgi:maintenance-window",
+          "value": "Tuesday 03:00-04:30 Europe/Berlin"
+        },
+        {
+          "name": "cgi:responsible-team",
+          "value": "Team Mobile Banking"
+        },
+        {
+          "name": "cgi:responsible-team:contact",
+          "value": "mobile-banking@musterbank.example"
+        },
+        {
+          "name": "cgi:internet-reachability",
+          "value": "true"
+        },
+        {
+          "name": "cgi:internet-reachability:scope",
+          "value": "Internet"
+        },
+        {
+          "name": "cgi:environment",
+          "value": "production"
+        },
+        {
+          "name": "cgi:last-patch-date",
+          "value": "2026-11-22"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "Lukas Muster",
+        "email": "mobile-banking@musterbank.example",
+        "phone": "+49 30 0000000"
+      }
+    ],
+    "manufacture": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Lukas Muster",
+          "email": "mobile-banking@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Lukas Muster",
+          "email": "mobile-banking@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "tools": [
+      {
+        "vendor": "sbom-enrich",
+        "name": "enrich.py",
+        "version": "1.0"
+      }
+    ],
+    "properties": [
+      {
+        "name": "sbom:data-origin",
+        "value": "fictional-test-data"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/express@4.18.2",
+      "name": "express",
+      "version": "4.18.2",
+      "purl": "pkg:npm/express@4.18.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:expressjs:express:4.18.2:*:*:*:*:*:*:*",
+      "author": "TJ Holowaychuk",
+      "publisher": "dougwilson",
+      "description": "Fast, unopinionated, minimalist web framework",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://expressjs.com/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/expressjs/express"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/expressjs/express/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/express/4.18.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/body-parser@1.20.2",
+      "name": "body-parser",
+      "version": "1.20.2",
+      "purl": "pkg:npm/body-parser@1.20.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:expressjs:body-parser:1.20.2:*:*:*:*:*:*:*",
+      "publisher": "dougwilson",
+      "description": "Node.js body parsing middleware",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/expressjs/body-parser#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/expressjs/body-parser"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/expressjs/body-parser/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/body-parser/1.20.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/jsonwebtoken@9.0.1",
+      "name": "jsonwebtoken",
+      "version": "9.0.1",
+      "purl": "pkg:npm/jsonwebtoken@9.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:auth0:jsonwebtoken:9.0.1:*:*:*:*:*:*:*",
+      "author": "auth0",
+      "publisher": "jake.lacey",
+      "description": "JSON Web Token implementation (symmetric and asymmetric)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/auth0/node-jsonwebtoken#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/auth0/node-jsonwebtoken"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/auth0/node-jsonwebtoken/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/jsonwebtoken/9.0.1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/helmet@7.0.0",
+      "name": "helmet",
+      "version": "7.0.0",
+      "purl": "pkg:npm/helmet@7.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Adam Baldwin",
+      "publisher": "evanhahn",
+      "description": "help secure Express/Connect apps with various HTTP headers",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://helmetjs.github.io/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/helmetjs/helmet"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/helmetjs/helmet/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/helmet/7.0.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cors@2.8.5",
+      "name": "cors",
+      "version": "2.8.5",
+      "purl": "pkg:npm/cors@2.8.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Troy Goode",
+      "publisher": "dougwilson",
+      "description": "Node.js CORS middleware",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/expressjs/cors#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/expressjs/cors"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/expressjs/cors/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/cors/2.8.5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ws@8.13.0",
+      "name": "ws",
+      "version": "8.13.0",
+      "purl": "pkg:npm/ws@8.13.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Einar Otto Stangvik",
+      "publisher": "lpinca",
+      "description": "Simple to use, blazing fast and thoroughly tested websocket client and server for Node.js",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/websockets/ws"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/websockets/ws"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/websockets/ws/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/ws/8.13.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/socket.io@4.7.2",
+      "name": "socket.io",
+      "version": "4.7.2",
+      "purl": "pkg:npm/socket.io@4.7.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:socket:socket.io:4.7.2:*:*:*:*:*:*:*",
+      "publisher": "darrachequesne",
+      "description": "node.js realtime framework server",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/socketio/socket.io#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/socketio/socket.io"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/socketio/socket.io/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/socket.io/4.7.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/pg@8.11.1",
+      "name": "pg",
+      "version": "8.11.1",
+      "purl": "pkg:npm/pg@8.11.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Brian Carlson",
+      "publisher": "brianc",
+      "description": "PostgreSQL client - pure javascript & libpq with the same API",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/brianc/node-postgres"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/brianc/node-postgres"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/brianc/node-postgres/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/pg/8.11.1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/uuid@9.0.0",
+      "name": "uuid",
+      "version": "9.0.0",
+      "purl": "pkg:npm/uuid@9.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "publisher": "ctavan",
+      "description": "RFC4122 (v1, v4, and v5) UUIDs",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/uuidjs/uuid#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/uuidjs/uuid"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/uuidjs/uuid/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/uuid/9.0.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/axios@1.4.0",
+      "name": "axios",
+      "version": "1.4.0",
+      "purl": "pkg:npm/axios@1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:axios:axios:1.4.0:*:*:*:*:*:*:*",
+      "author": "Matt Zabriskie",
+      "publisher": "jasonsaayman",
+      "description": "Promise based HTTP client for the browser and node.js",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://axios-http.com"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/axios/axios"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/axios/axios/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/axios/1.4.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/winston@3.10.0",
+      "name": "winston",
+      "version": "3.10.0",
+      "purl": "pkg:npm/winston@3.10.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Charlie Robbins",
+      "publisher": "dabh",
+      "description": "A logger for just about everything.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/winstonjs/winston#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/winstonjs/winston"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/winstonjs/winston/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/winston/3.10.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/joi@17.9.2",
+      "name": "joi",
+      "version": "17.9.2",
+      "purl": "pkg:npm/joi@17.9.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "publisher": "marsup",
+      "description": "Object schema validation",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/hapijs/joi#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/hapijs/joi"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/hapijs/joi/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/joi/17.9.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ajv@8.12.0",
+      "name": "ajv",
+      "version": "8.12.0",
+      "purl": "pkg:npm/ajv@8.12.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Evgeny Poberezkin",
+      "publisher": "esp",
+      "description": "Another JSON Schema Validator",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://ajv.js.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/ajv-validator/ajv"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/ajv-validator/ajv/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/ajv/8.12.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/semver@7.5.4",
+      "name": "semver",
+      "version": "7.5.4",
+      "purl": "pkg:npm/semver@7.5.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "author": "GitHub Inc.",
+      "publisher": "npm-cli-ops",
+      "description": "The semantic version parser used by npm.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/npm/node-semver#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/npm/node-semver"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/npm/node-semver/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/semver/7.5.4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/qs@6.11.0",
+      "name": "qs",
+      "version": "6.11.0",
+      "purl": "pkg:npm/qs@6.11.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:qs_project:qs:6.11.0:*:*:*:*:*:*:*",
+      "publisher": "ljharb",
+      "description": "A querystring parser that supports nesting and arrays, with a depth limit",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ljharb/qs"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/ljharb/qs"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/ljharb/qs/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/qs/6.11.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/jws@3.2.2",
+      "name": "jws",
+      "version": "3.2.2",
+      "purl": "pkg:npm/jws@3.2.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Brian J Brennan",
+      "publisher": "omsmith",
+      "description": "Implementation of JSON Web Signatures",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/brianloveswords/node-jws#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/brianloveswords/node-jws"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/brianloveswords/node-jws/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/jws/3.2.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/follow-redirects@1.15.2",
+      "name": "follow-redirects",
+      "version": "1.15.2",
+      "purl": "pkg:npm/follow-redirects@1.15.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Ruben Verborgh",
+      "publisher": "rubenverborgh",
+      "description": "HTTP and HTTPS modules that follow redirects.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/follow-redirects/follow-redirects"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/follow-redirects/follow-redirects"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/follow-redirects/follow-redirects/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "npm-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "registry.npmjs.org/follow-redirects/1.15.2"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "mobile-banking-backend@4.9.0",
+      "dependsOn": [
+        "pkg:npm/express@4.18.2",
+        "pkg:npm/body-parser@1.20.2",
+        "pkg:npm/jsonwebtoken@9.0.1",
+        "pkg:npm/helmet@7.0.0",
+        "pkg:npm/cors@2.8.5",
+        "pkg:npm/ws@8.13.0",
+        "pkg:npm/socket.io@4.7.2",
+        "pkg:npm/pg@8.11.1",
+        "pkg:npm/uuid@9.0.0",
+        "pkg:npm/axios@1.4.0",
+        "pkg:npm/winston@3.10.0",
+        "pkg:npm/joi@17.9.2",
+        "pkg:npm/ajv@8.12.0",
+        "pkg:npm/semver@7.5.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/express@4.18.2",
+      "dependsOn": [
+        "pkg:npm/body-parser@1.20.2",
+        "pkg:npm/qs@6.11.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/body-parser@1.20.2",
+      "dependsOn": [
+        "pkg:npm/qs@6.11.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/jsonwebtoken@9.0.1",
+      "dependsOn": [
+        "pkg:npm/jws@3.2.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/helmet@7.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/cors@2.8.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/ws@8.13.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/socket.io@4.7.2",
+      "dependsOn": [
+        "pkg:npm/ws@8.13.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/pg@8.11.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/uuid@9.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/axios@1.4.0",
+      "dependsOn": [
+        "pkg:npm/follow-redirects@1.15.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/winston@3.10.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/joi@17.9.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/ajv@8.12.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/semver@7.5.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/qs@6.11.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/jws@3.2.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/follow-redirects@1.15.2",
+      "dependsOn": []
+    }
+  ]
+}

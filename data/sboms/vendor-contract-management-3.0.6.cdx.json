@@ -1,0 +1,1445 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:703e9b19-2ff7-5f4d-869b-8c163b132945",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T11:02:48.312Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "vendor-contract-management@3.0.6",
+      "name": "vendor-contract-management",
+      "version": "3.0.6",
+      "supplier": {
+        "name": "Fiktive Musterbank AG",
+        "url": [
+          "https://www.musterbank.example"
+        ],
+        "contact": [
+          {
+            "name": "Rainer Demo",
+            "email": "procurement@musterbank.example",
+            "phone": "+49 30 0000000"
+          }
+        ]
+      },
+      "author": "Rainer Demo",
+      "publisher": "Fiktive Musterbank AG",
+      "description": "vendor-contract-management (Team Einkauf) der Fiktive Musterbank AG – fiktive Testdaten.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.musterbank.example/produkte/procurement"
+        },
+        {
+          "type": "vcs",
+          "url": "https://git.musterbank.example/procurement"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://jira.musterbank.example/projects/PROCUREMENT"
+        },
+        {
+          "type": "security-contact",
+          "url": "mailto:security@musterbank.example"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:data-origin",
+          "value": "fictional-test-data"
+        },
+        {
+          "name": "cgi:business-process:rank",
+          "value": "12"
+        },
+        {
+          "name": "cgi:business-process:name",
+          "value": "Procurement & HR Management"
+        },
+        {
+          "name": "cgi:business-process:description",
+          "value": "Managing employees, recruitment, training, vendors, contracts and supporting administrative functions."
+        },
+        {
+          "name": "cgi:maintenance-window",
+          "value": "Saturday 21:00-23:00 Europe/Berlin"
+        },
+        {
+          "name": "cgi:responsible-team",
+          "value": "Team Einkauf"
+        },
+        {
+          "name": "cgi:responsible-team:contact",
+          "value": "procurement@musterbank.example"
+        },
+        {
+          "name": "cgi:internet-reachability",
+          "value": "false"
+        },
+        {
+          "name": "cgi:internet-reachability:scope",
+          "value": "Internal"
+        },
+        {
+          "name": "cgi:environment",
+          "value": "staging"
+        },
+        {
+          "name": "cgi:last-patch-date",
+          "value": "2026-10-02"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "Rainer Demo",
+        "email": "procurement@musterbank.example",
+        "phone": "+49 30 0000000"
+      }
+    ],
+    "manufacture": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Rainer Demo",
+          "email": "procurement@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Rainer Demo",
+          "email": "procurement@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "tools": [
+      {
+        "vendor": "sbom-enrich",
+        "name": "enrich.py",
+        "version": "1.0"
+      }
+    ],
+    "properties": [
+      {
+        "name": "sbom:data-origin",
+        "value": "fictional-test-data"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-webmvc@5.3.27",
+      "name": "spring-webmvc",
+      "version": "5.3.27",
+      "purl": "pkg:maven/org.springframework/spring-webmvc@5.3.27",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.springframework",
+      "cpe": "cpe:2.3:a:vmware:spring_framework:5.3.27:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Spring IO",
+        "url": [
+          "https://spring.io/projects/spring-framework"
+        ],
+        "contact": [
+          {
+            "name": "Juergen Hoeller"
+          }
+        ]
+      },
+      "author": "Juergen Hoeller",
+      "publisher": "Spring IO",
+      "description": "Spring Web MVC",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.springframework:spring-webmvc:5.3.27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.hibernate/hibernate-core@5.6.15.Final",
+      "name": "hibernate-core",
+      "version": "5.6.15.Final",
+      "purl": "pkg:maven/org.hibernate/hibernate-core@5.6.15.Final",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-only"
+          }
+        }
+      ],
+      "group": "org.hibernate",
+      "cpe": "cpe:2.3:a:hibernate:hibernate_orm:5.6.15.Final:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Hibernate.org",
+        "url": [
+          "https://hibernate.org"
+        ],
+        "contact": [
+          {
+            "name": "The Hibernate Development Team"
+          }
+        ]
+      },
+      "author": "The Hibernate Development Team",
+      "publisher": "Hibernate.org",
+      "description": "Hibernate's core ORM functionality",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://hibernate.org/orm"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/hibernate/hibernate-orm"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://hibernate.atlassian.net/browse/HHH"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.hibernate:hibernate-core:5.6.15.Final"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+      "name": "jackson-databind",
+      "version": "2.15.2",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.fasterxml.jackson.core",
+      "cpe": "cpe:2.3:a:fasterxml:jackson-databind:2.15.2:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "FasterXML",
+        "url": [
+          "http://fasterxml.com/"
+        ],
+        "contact": [
+          {
+            "name": "Tatu Saloranta"
+          }
+        ]
+      },
+      "author": "Tatu Saloranta",
+      "publisher": "FasterXML",
+      "description": "General data-binding functionality for Jackson: works on core streaming API",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/FasterXML/jackson-databind"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/FasterXML/${project.artifactId}/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.fasterxml.jackson.core:jackson-databind:2.15.2; com.fasterxml.jackson:jackson-base:2.15.2; com.fasterxml.jackson:jackson-bom:2.15.2; com.fasterxml.jackson:jackson-parent:2.15; com.fasterxml:oss-parent:50"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/ch.qos.logback/logback-classic@1.4.8",
+      "name": "logback-classic",
+      "version": "1.4.8",
+      "purl": "pkg:maven/ch.qos.logback/logback-classic@1.4.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0"
+          }
+        }
+      ],
+      "group": "ch.qos.logback",
+      "cpe": "cpe:2.3:a:qos:logback:1.4.8:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "QOS.ch",
+        "url": [
+          "http://www.qos.ch"
+        ],
+        "contact": [
+          {
+            "name": "Ceki Gulcu"
+          },
+          {
+            "name": "Joern Huxhorn"
+          }
+        ]
+      },
+      "author": "Ceki Gulcu, Joern Huxhorn",
+      "publisher": "QOS.ch",
+      "description": "logback-classic module",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://logback.qos.ch"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/qos-ch/logback"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "ch.qos.logback:logback-classic:1.4.8; ch.qos.logback:logback-parent:1.4.8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+      "name": "HikariCP",
+      "version": "5.0.1",
+      "purl": "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.zaxxer",
+      "supplier": {
+        "name": "Zaxxer.com",
+        "url": [
+          "https://github.com/brettwooldridge"
+        ],
+        "contact": [
+          {
+            "name": "Brett Wooldridge"
+          }
+        ]
+      },
+      "author": "Brett Wooldridge",
+      "publisher": "Zaxxer.com",
+      "description": "Ultimate JDBC Connection Pool",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/brettwooldridge/HikariCP"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/brettwooldridge/HikariCP"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.zaxxer:HikariCP:5.0.1; org.sonatype.oss:oss-parent:9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.postgresql/postgresql@42.6.0",
+      "name": "postgresql",
+      "version": "42.6.0",
+      "purl": "pkg:maven/org.postgresql/postgresql@42.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "group": "org.postgresql",
+      "cpe": "cpe:2.3:a:postgresql:postgresql_jdbc:42.6.0:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "PostgreSQL Global Development Group",
+        "url": [
+          "https://jdbc.postgresql.org/"
+        ],
+        "contact": [
+          {
+            "name": "Dave Cramer"
+          },
+          {
+            "name": "Kris Jurka"
+          },
+          {
+            "name": "Oliver Jowett"
+          },
+          {
+            "name": "Craig Ringer"
+          },
+          {
+            "name": "Vladimir Sitnikov"
+          },
+          {
+            "name": "Brett Okken"
+          }
+        ]
+      },
+      "author": "Dave Cramer, Kris Jurka, Oliver Jowett, Craig Ringer, Vladimir Sitnikov, Brett Okken",
+      "publisher": "PostgreSQL Global Development Group",
+      "description": "PostgreSQL JDBC Driver Postgresql",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://jdbc.postgresql.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/pgjdbc/pgjdbc"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pgjdbc/pgjdbc/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.postgresql:postgresql:42.6.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.poi/poi-ooxml@5.2.3",
+      "name": "poi-ooxml",
+      "version": "5.2.3",
+      "purl": "pkg:maven/org.apache.poi/poi-ooxml@5.2.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.apache.poi",
+      "cpe": "cpe:2.3:a:apache:poi:5.2.3:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Apache Software Foundation",
+        "url": [
+          "http://www.apache.org/"
+        ]
+      },
+      "publisher": "Apache Software Foundation",
+      "description": "Apache POI - Java API To Access Microsoft Format Files",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://poi.apache.org/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.apache.poi:poi-ooxml:5.2.3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.pdfbox/pdfbox@2.0.29",
+      "name": "pdfbox",
+      "version": "2.0.29",
+      "purl": "pkg:maven/org.apache.pdfbox/pdfbox@2.0.29",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.apache.pdfbox",
+      "cpe": "cpe:2.3:a:apache:pdfbox:2.0.29:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "The Apache Software Foundation",
+        "url": [
+          "http://pdfbox.apache.org"
+        ],
+        "contact": [
+          {
+            "name": "Andreas Lehmkühler"
+          },
+          {
+            "name": "Adam Nichols"
+          },
+          {
+            "name": "Ben Litchfield"
+          },
+          {
+            "name": "Brian Carrier"
+          },
+          {
+            "name": "Daniel Wilson"
+          },
+          {
+            "name": "Guillaume Bailleul"
+          },
+          {
+            "name": "Jörg Henne"
+          },
+          {
+            "name": "Sebastian Holder"
+          },
+          {
+            "name": "John Hewson"
+          },
+          {
+            "name": "Jeremias Maerki"
+          },
+          {
+            "name": "Kevin Jackson"
+          },
+          {
+            "name": "Johannes Koch"
+          },
+          {
+            "name": "Carolin Köhler"
+          },
+          {
+            "name": "Matthäus Mayer"
+          },
+          {
+            "name": "Maruan Sahyoun"
+          },
+          {
+            "name": "Phillipp Koch"
+          },
+          {
+            "name": "Tim Allison"
+          },
+          {
+            "name": "Thomas Chojecki"
+          },
+          {
+            "name": "Timo Boehme"
+          },
+          {
+            "name": "Tilman Hausherr"
+          },
+          {
+            "name": "Villu Ruusmann"
+          },
+          {
+            "name": "Eric Leleu"
+          },
+          {
+            "name": "Jukka Zitting"
+          }
+        ]
+      },
+      "author": "Andreas Lehmkühler, Adam Nichols, Ben Litchfield, Brian Carrier, Daniel Wilson, Guillaume Bailleul, Jörg Henne, Sebastian Holder, John Hewson, Jeremias Maerki, Kevin Jackson, Johannes Koch, Carolin Köhler, Matthäus Mayer, Maruan Sahyoun, Phillipp Koch, Tim Allison, Thomas Chojecki, Timo Boehme, Tilman Hausherr, Villu Ruusmann, Eric Leleu, Jukka Zitting",
+      "publisher": "The Apache Software Foundation",
+      "description": "The Apache PDFBox library is an open source Java tool for working with PDF documents.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.apache.org/"
+        },
+        {
+          "type": "vcs",
+          "url": "http://svn.apache.org/viewvc/maven/pom/tags/2.0.29/pdfbox-parent"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://issues.apache.org/jira/browse/PDFBOX"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.apache.pdfbox:pdfbox:2.0.29; org.apache.pdfbox:pdfbox-parent:2.0.29; org.apache:apache:19"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-io/commons-io@2.13.0",
+      "name": "commons-io",
+      "version": "2.13.0",
+      "purl": "pkg:maven/commons-io/commons-io@2.13.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "commons-io",
+      "supplier": {
+        "name": "The Apache Software Foundation",
+        "url": [
+          "https://www.apache.org/"
+        ],
+        "contact": [
+          {
+            "name": "Scott Sanders"
+          },
+          {
+            "name": "dIon Gillard"
+          },
+          {
+            "name": "Nicola Ken Barozzi"
+          },
+          {
+            "name": "Henri Yandell"
+          },
+          {
+            "name": "Stephen Colebourne"
+          },
+          {
+            "name": "Jeremias Maerki"
+          },
+          {
+            "name": "Matthew Hawthorne"
+          },
+          {
+            "name": "Martin Cooper"
+          },
+          {
+            "name": "Rob Oxspring"
+          },
+          {
+            "name": "Jochen Wiedmann"
+          },
+          {
+            "name": "Niall Pemberton"
+          },
+          {
+            "name": "Jukka Zitting"
+          },
+          {
+            "name": "Gary Gregory"
+          },
+          {
+            "name": "Kristian Rosenvold"
+          }
+        ]
+      },
+      "author": "Scott Sanders, dIon Gillard, Nicola Ken Barozzi, Henri Yandell, Stephen Colebourne, Jeremias Maerki, Matthew Hawthorne, Martin Cooper, Rob Oxspring, Jochen Wiedmann, Niall Pemberton, Jukka Zitting, Gary Gregory, Kristian Rosenvold",
+      "publisher": "The Apache Software Foundation",
+      "description": "The Apache Commons IO library contains utility classes, stream implementations, file filters, file comparators, endian transformation classes, and much more.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://commons.apache.org/proper/commons-io/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://gitbox.apache.org/repos/asf?p=commons-io"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://issues.apache.org/jira/browse/IO"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "commons-io:commons-io:2.13.0; org.apache.commons:commons-parent:58; org.apache:apache:29"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.flywaydb/flyway-core@9.21.1",
+      "name": "flyway-core",
+      "version": "9.21.1",
+      "purl": "pkg:maven/org.flywaydb/flyway-core@9.21.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.flywaydb",
+      "cpe": "cpe:2.3:a:red-gate:flyway:9.21.1:*:*:*:*:*:*:*",
+      "author": "flyway",
+      "description": "Flyway: Database Migrations Made Easy.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://flywaydb.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/flyway/flyway"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.flywaydb:flyway-core:9.21.1; org.flywaydb:flyway-parent:9.21.1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-web@5.3.27",
+      "name": "spring-web",
+      "version": "5.3.27",
+      "purl": "pkg:maven/org.springframework/spring-web@5.3.27",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.springframework",
+      "cpe": "cpe:2.3:a:vmware:spring_framework:5.3.27:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Spring IO",
+        "url": [
+          "https://spring.io/projects/spring-framework"
+        ],
+        "contact": [
+          {
+            "name": "Juergen Hoeller"
+          }
+        ]
+      },
+      "author": "Juergen Hoeller",
+      "publisher": "Spring IO",
+      "description": "Spring Web",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.springframework:spring-web:5.3.27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-beans@5.3.27",
+      "name": "spring-beans",
+      "version": "5.3.27",
+      "purl": "pkg:maven/org.springframework/spring-beans@5.3.27",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.springframework",
+      "cpe": "cpe:2.3:a:vmware:spring_framework:5.3.27:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Spring IO",
+        "url": [
+          "https://spring.io/projects/spring-framework"
+        ],
+        "contact": [
+          {
+            "name": "Juergen Hoeller"
+          }
+        ]
+      },
+      "author": "Juergen Hoeller",
+      "publisher": "Spring IO",
+      "description": "Spring Beans",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.springframework:spring-beans:5.3.27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-core@5.3.27",
+      "name": "spring-core",
+      "version": "5.3.27",
+      "purl": "pkg:maven/org.springframework/spring-core@5.3.27",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.springframework",
+      "cpe": "cpe:2.3:a:vmware:spring_framework:5.3.27:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Spring IO",
+        "url": [
+          "https://spring.io/projects/spring-framework"
+        ],
+        "contact": [
+          {
+            "name": "Juergen Hoeller"
+          }
+        ]
+      },
+      "author": "Juergen Hoeller",
+      "publisher": "Spring IO",
+      "description": "Spring Core",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.springframework:spring-core:5.3.27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-jcl@5.3.27",
+      "name": "spring-jcl",
+      "version": "5.3.27",
+      "purl": "pkg:maven/org.springframework/spring-jcl@5.3.27",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.springframework",
+      "supplier": {
+        "name": "Spring IO",
+        "url": [
+          "https://spring.io/projects/spring-framework"
+        ],
+        "contact": [
+          {
+            "name": "Juergen Hoeller"
+          }
+        ]
+      },
+      "author": "Juergen Hoeller",
+      "publisher": "Spring IO",
+      "description": "Spring Commons Logging Bridge",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.springframework:spring-jcl:5.3.27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jboss.logging/jboss-logging@3.4.3.Final",
+      "name": "jboss-logging",
+      "version": "3.4.3.Final",
+      "purl": "pkg:maven/org.jboss.logging/jboss-logging@3.4.3.Final",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.jboss.logging",
+      "supplier": {
+        "name": "JBoss by Red Hat",
+        "url": [
+          "http://www.jboss.org"
+        ],
+        "contact": [
+          {
+            "name": "JBoss.org Community"
+          }
+        ]
+      },
+      "author": "JBoss.org Community",
+      "publisher": "JBoss by Red Hat",
+      "description": "The JBoss Logging Framework",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.jboss.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/jboss-logging/jboss-logging"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://issues.redhat.com/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.jboss.logging:jboss-logging:3.4.3.Final; org.jboss:jboss-parent:39"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+      "name": "jackson-annotations",
+      "version": "2.15.2",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.fasterxml.jackson.core",
+      "supplier": {
+        "name": "FasterXML",
+        "url": [
+          "http://fasterxml.com/"
+        ],
+        "contact": [
+          {
+            "name": "Tatu Saloranta"
+          }
+        ]
+      },
+      "author": "Tatu Saloranta",
+      "publisher": "FasterXML",
+      "description": "Core annotations used for value types, used by Jackson data binding package.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/FasterXML/jackson-annotations"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/FasterXML/${project.artifactId}/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.fasterxml.jackson.core:jackson-annotations:2.15.2; com.fasterxml.jackson:jackson-parent:2.15; com.fasterxml:oss-parent:50"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+      "name": "jackson-core",
+      "version": "2.15.2",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.fasterxml.jackson.core",
+      "supplier": {
+        "name": "FasterXML",
+        "url": [
+          "http://fasterxml.com/"
+        ],
+        "contact": [
+          {
+            "name": "Tatu Saloranta"
+          }
+        ]
+      },
+      "author": "Tatu Saloranta",
+      "publisher": "FasterXML",
+      "description": "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson-core"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/FasterXML/jackson-core"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/FasterXML/${project.artifactId}/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.fasterxml.jackson.core:jackson-core:2.15.2; com.fasterxml.jackson:jackson-base:2.15.2; com.fasterxml.jackson:jackson-bom:2.15.2; com.fasterxml.jackson:jackson-parent:2.15; com.fasterxml:oss-parent:50"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/ch.qos.logback/logback-core@1.4.8",
+      "name": "logback-core",
+      "version": "1.4.8",
+      "purl": "pkg:maven/ch.qos.logback/logback-core@1.4.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0"
+          }
+        }
+      ],
+      "group": "ch.qos.logback",
+      "cpe": "cpe:2.3:a:qos:logback:1.4.8:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "QOS.ch",
+        "url": [
+          "http://www.qos.ch"
+        ],
+        "contact": [
+          {
+            "name": "Ceki Gulcu"
+          },
+          {
+            "name": "Joern Huxhorn"
+          }
+        ]
+      },
+      "author": "Ceki Gulcu, Joern Huxhorn",
+      "publisher": "QOS.ch",
+      "description": "logback-core module",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://logback.qos.ch"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/qos-ch/logback"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "ch.qos.logback:logback-core:1.4.8; ch.qos.logback:logback-parent:1.4.8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "name": "slf4j-api",
+      "version": "2.0.7",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "group": "org.slf4j",
+      "supplier": {
+        "name": "QOS.ch",
+        "url": [
+          "http://www.qos.ch"
+        ],
+        "contact": [
+          {
+            "name": "Ceki Gulcu"
+          }
+        ]
+      },
+      "author": "Ceki Gulcu",
+      "publisher": "QOS.ch",
+      "description": "The slf4j API",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.slf4j.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/qos-ch/slf4j"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.slf4j:slf4j-api:2.0.7; org.slf4j:slf4j-parent:2.0.7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.checkerframework/checker-qual@3.31.0",
+      "name": "checker-qual",
+      "version": "3.31.0",
+      "purl": "pkg:maven/org.checkerframework/checker-qual@3.31.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "group": "org.checkerframework",
+      "author": "Michael Ernst, Suzanne Millstein",
+      "description": "checker-qual contains annotations (type qualifiers) that a programmer writes to specify Java code for type-checking by the Checker Framework.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://checkerframework.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/typetools/checker-framework"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.checkerframework:checker-qual:3.31.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.poi/poi@5.2.3",
+      "name": "poi",
+      "version": "5.2.3",
+      "purl": "pkg:maven/org.apache.poi/poi@5.2.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.apache.poi",
+      "cpe": "cpe:2.3:a:apache:poi:5.2.3:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Apache Software Foundation",
+        "url": [
+          "http://www.apache.org/"
+        ]
+      },
+      "publisher": "Apache Software Foundation",
+      "description": "Apache POI - Java API To Access Microsoft Format Files",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://poi.apache.org/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.apache.poi:poi:5.2.3"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "vendor-contract-management@3.0.6",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-webmvc@5.3.27",
+        "pkg:maven/org.hibernate/hibernate-core@5.6.15.Final",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+        "pkg:maven/ch.qos.logback/logback-classic@1.4.8",
+        "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+        "pkg:maven/org.postgresql/postgresql@42.6.0",
+        "pkg:maven/org.apache.poi/poi-ooxml@5.2.3",
+        "pkg:maven/org.apache.pdfbox/pdfbox@2.0.29",
+        "pkg:maven/commons-io/commons-io@2.13.0",
+        "pkg:maven/org.flywaydb/flyway-core@9.21.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.27",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-web@5.3.27",
+        "pkg:maven/org.springframework/spring-beans@5.3.27",
+        "pkg:maven/org.springframework/spring-core@5.3.27"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hibernate/hibernate-core@5.6.15.Final",
+      "dependsOn": [
+        "pkg:maven/org.jboss.logging/jboss-logging@3.4.3.Final"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/ch.qos.logback/logback-classic@1.4.8",
+      "dependsOn": [
+        "pkg:maven/ch.qos.logback/logback-core@1.4.8",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.postgresql/postgresql@42.6.0",
+      "dependsOn": [
+        "pkg:maven/org.checkerframework/checker-qual@3.31.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.poi/poi-ooxml@5.2.3",
+      "dependsOn": [
+        "pkg:maven/org.apache.poi/poi@5.2.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.pdfbox/pdfbox@2.0.29",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-io/commons-io@2.13.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.flywaydb/flyway-core@9.21.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-web@5.3.27",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-beans@5.3.27",
+        "pkg:maven/org.springframework/spring-core@5.3.27"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-beans@5.3.27",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@5.3.27"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-core@5.3.27",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-jcl@5.3.27"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-jcl@5.3.27",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jboss.logging/jboss-logging@3.4.3.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/ch.qos.logback/logback-core@1.4.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.checkerframework/checker-qual@3.31.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.poi/poi@5.2.3",
+      "dependsOn": []
+    }
+  ]
+}

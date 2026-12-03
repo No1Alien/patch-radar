@@ -1,0 +1,929 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:e5b295c0-49df-5864-9f95-2adf70069664",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T11:01:17.143Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "kyc-onboarding-service@2.2.0",
+      "name": "kyc-onboarding-service",
+      "version": "2.2.0",
+      "supplier": {
+        "name": "Fiktive Musterbank AG",
+        "url": [
+          "https://www.musterbank.example"
+        ],
+        "contact": [
+          {
+            "name": "Mia Demo",
+            "email": "kyc-onboarding@musterbank.example",
+            "phone": "+49 30 0000000"
+          }
+        ]
+      },
+      "author": "Mia Demo",
+      "publisher": "Fiktive Musterbank AG",
+      "description": "kyc-onboarding-service (Team Kundenidentifikation) der Fiktive Musterbank AG – fiktive Testdaten.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.musterbank.example/produkte/kyc-onboarding"
+        },
+        {
+          "type": "vcs",
+          "url": "https://git.musterbank.example/kyc-onboarding"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://jira.musterbank.example/projects/KYC-ONBOARDING"
+        },
+        {
+          "type": "security-contact",
+          "url": "mailto:security@musterbank.example"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:data-origin",
+          "value": "fictional-test-data"
+        },
+        {
+          "name": "cgi:business-process:rank",
+          "value": "5"
+        },
+        {
+          "name": "cgi:business-process:name",
+          "value": "Regulatory Compliance & AML"
+        },
+        {
+          "name": "cgi:business-process:description",
+          "value": "KYC, anti-money laundering, sanctions screening, fraud prevention, regulatory reporting and compliance controls."
+        },
+        {
+          "name": "cgi:maintenance-window",
+          "value": "Tuesday 21:00-23:00 Europe/Berlin"
+        },
+        {
+          "name": "cgi:responsible-team",
+          "value": "Team Kundenidentifikation"
+        },
+        {
+          "name": "cgi:responsible-team:contact",
+          "value": "kyc-onboarding@musterbank.example"
+        },
+        {
+          "name": "cgi:internet-reachability",
+          "value": "false"
+        },
+        {
+          "name": "cgi:internet-reachability:scope",
+          "value": "Internal"
+        },
+        {
+          "name": "cgi:environment",
+          "value": "staging"
+        },
+        {
+          "name": "cgi:last-patch-date",
+          "value": "2026-08-05"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "Mia Demo",
+        "email": "kyc-onboarding@musterbank.example",
+        "phone": "+49 30 0000000"
+      }
+    ],
+    "manufacture": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Mia Demo",
+          "email": "kyc-onboarding@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Mia Demo",
+          "email": "kyc-onboarding@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "tools": [
+      {
+        "vendor": "sbom-enrich",
+        "name": "enrich.py",
+        "version": "1.0"
+      }
+    ],
+    "properties": [
+      {
+        "name": "sbom:data-origin",
+        "value": "fictional-test-data"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/Django@3.2.12",
+      "name": "Django",
+      "version": "3.2.12",
+      "purl": "pkg:pypi/Django@3.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:djangoproject:django:3.2.12:*:*:*:*:*:*:*",
+      "author": "Django Software Foundation",
+      "description": "A high-level Python Web framework that encourages rapid development and clean, pragmatic design.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.djangoproject.com/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/django/django"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://code.djangoproject.com/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/Django/3.2.12"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.25.0",
+      "name": "requests",
+      "version": "2.25.0",
+      "purl": "pkg:pypi/requests@2.25.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:python-requests:requests:2.25.0:*:*:*:*:*:*:*",
+      "author": "Kenneth Reitz",
+      "description": "Python HTTP for Humans.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://requests.readthedocs.io"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/psf/requests"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/requests/2.25.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/Pillow@9.4.0",
+      "name": "Pillow",
+      "version": "9.4.0",
+      "purl": "pkg:pypi/Pillow@9.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "HPND"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:python:pillow:9.4.0:*:*:*:*:*:*:*",
+      "author": "Alex Clark (PIL Fork Author)",
+      "description": "Python Imaging Library (Fork)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://python-pillow.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-pillow/Pillow"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/Pillow/9.4.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cryptography@39.0.0",
+      "name": "cryptography",
+      "version": "39.0.0",
+      "purl": "pkg:pypi/cryptography@39.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:cryptography_project:cryptography:39.0.0:*:*:*:*:*:*:*",
+      "author": "The Python Cryptographic Authority, individual contributors",
+      "description": "cryptography is a package which provides cryptographic recipes and primitives to Python developers.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pyca/cryptography"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/pyca/cryptography/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pyca/cryptography/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/cryptography/39.0.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/lxml@4.9.2",
+      "name": "lxml",
+      "version": "4.9.2",
+      "purl": "pkg:pypi/lxml@4.9.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:lxml:lxml:4.9.2:*:*:*:*:*:*:*",
+      "author": "lxml dev team",
+      "description": "Powerful and Pythonic XML processing library combining libxml2/libxslt with the ElementTree API.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://lxml.de/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/lxml/lxml"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/lxml/4.9.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/celery@5.2.7",
+      "name": "celery",
+      "version": "5.2.7",
+      "purl": "pkg:pypi/celery@5.2.7",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:celeryproject:celery:5.2.7:*:*:*:*:*:*:*",
+      "author": "Ask Solem",
+      "description": "Distributed Task Queue.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://celeryproject.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/celery/celery"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/celery/celery/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/celery/5.2.7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/redis@4.5.4",
+      "name": "redis",
+      "version": "4.5.4",
+      "purl": "pkg:pypi/redis@4.5.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:redis:redis-py:4.5.4:*:*:*:*:*:*:*",
+      "author": "Redis Inc.",
+      "description": "Python client for Redis database and key-value store",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/redis/redis-py"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/redis/redis-py"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/redis/redis-py/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/redis/4.5.4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/psycopg2-binary@2.9.5",
+      "name": "psycopg2-binary",
+      "version": "2.9.5",
+      "purl": "pkg:pypi/psycopg2-binary@2.9.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-only"
+          }
+        }
+      ],
+      "author": "Federico Di Gregorio",
+      "description": "psycopg2 - Python-PostgreSQL Database Adapter",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://psycopg.org/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/psycopg/psycopg2"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/psycopg/psycopg2/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/psycopg2-binary/2.9.5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/boto3@1.26.100",
+      "name": "boto3",
+      "version": "1.26.100",
+      "purl": "pkg:pypi/boto3@1.26.100",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:amazon:boto3:1.26.100:*:*:*:*:*:*:*",
+      "author": "Amazon Web Services",
+      "description": "The AWS SDK for Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/boto/boto3"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/boto/boto3"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/boto3/1.26.100"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/PyJWT@2.6.0",
+      "name": "PyJWT",
+      "version": "2.6.0",
+      "purl": "pkg:pypi/PyJWT@2.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:pyjwt_project:pyjwt:2.6.0:*:*:*:*:*:*:*",
+      "author": "Jose Padilla",
+      "description": "JSON Web Token implementation in Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/jpadilla/pyjwt"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/jpadilla/pyjwt"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/PyJWT/2.6.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/gunicorn@20.1.0",
+      "name": "gunicorn",
+      "version": "20.1.0",
+      "purl": "pkg:pypi/gunicorn@20.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:gunicorn:gunicorn:20.1.0:*:*:*:*:*:*:*",
+      "author": "Benoit Chesneau",
+      "description": "WSGI HTTP Server for UNIX",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gunicorn.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/benoitc/gunicorn"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/benoitc/gunicorn/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/gunicorn/20.1.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/urllib3@1.26.4",
+      "name": "urllib3",
+      "version": "1.26.4",
+      "purl": "pkg:pypi/urllib3@1.26.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:python:urllib3:1.26.4:*:*:*:*:*:*:*",
+      "author": "Andrey Petrov",
+      "description": "HTTP library with thread-safe connection pooling, file post, and more.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://urllib3.readthedocs.io/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/urllib3/urllib3"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/urllib3/urllib3/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/urllib3/1.26.4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2020.12.5",
+      "name": "certifi",
+      "version": "2020.12.5",
+      "purl": "pkg:pypi/certifi@2020.12.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ],
+      "author": "Kenneth Reitz",
+      "description": "Python package for providing Mozilla's CA Bundle.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://certifiio.readthedocs.io/en/latest/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/certifi/python-certifi"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/certifi/2020.12.5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@2.10",
+      "name": "idna",
+      "version": "2.10",
+      "purl": "pkg:pypi/idna@2.10",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "author": "Kim Davies",
+      "description": "Internationalized Domain Names in Applications (IDNA)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/kjd/idna"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/kjd/idna"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/idna/2.10"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cffi@1.15.1",
+      "name": "cffi",
+      "version": "1.15.1",
+      "purl": "pkg:pypi/cffi@1.15.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Armin Rigo, Maciej Fijalkowski",
+      "description": "Foreign Function Interface for Python calling C code.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://cffi.readthedocs.org"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/cffi/1.15.1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/botocore@1.29.100",
+      "name": "botocore",
+      "version": "1.29.100",
+      "purl": "pkg:pypi/botocore@1.29.100",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "author": "Amazon Web Services",
+      "description": "Low-level, data-driven core of boto 3.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/boto/botocore"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/boto/botocore"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/botocore/1.29.100"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-dateutil@2.8.2",
+      "name": "python-dateutil",
+      "version": "2.8.2",
+      "purl": "pkg:pypi/python-dateutil@2.8.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "author": "Gustavo Niemeyer",
+      "description": "Extensions to the standard Python datetime module",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/dateutil/dateutil"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/dateutil/dateutil"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/python-dateutil/2.8.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/six@1.16.0",
+      "name": "six",
+      "version": "1.16.0",
+      "purl": "pkg:pypi/six@1.16.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Benjamin Peterson",
+      "description": "Python 2 and 3 compatibility utilities",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/benjaminp/six"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/benjaminp/six"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/six/1.16.0"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "kyc-onboarding-service@2.2.0",
+      "dependsOn": [
+        "pkg:pypi/Django@3.2.12",
+        "pkg:pypi/requests@2.25.0",
+        "pkg:pypi/Pillow@9.4.0",
+        "pkg:pypi/cryptography@39.0.0",
+        "pkg:pypi/lxml@4.9.2",
+        "pkg:pypi/celery@5.2.7",
+        "pkg:pypi/redis@4.5.4",
+        "pkg:pypi/psycopg2-binary@2.9.5",
+        "pkg:pypi/boto3@1.26.100",
+        "pkg:pypi/PyJWT@2.6.0",
+        "pkg:pypi/gunicorn@20.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/Django@3.2.12",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/requests@2.25.0",
+      "dependsOn": [
+        "pkg:pypi/urllib3@1.26.4",
+        "pkg:pypi/certifi@2020.12.5",
+        "pkg:pypi/idna@2.10"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/Pillow@9.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cryptography@39.0.0",
+      "dependsOn": [
+        "pkg:pypi/cffi@1.15.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/lxml@4.9.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/celery@5.2.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/redis@4.5.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/psycopg2-binary@2.9.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/boto3@1.26.100",
+      "dependsOn": [
+        "pkg:pypi/botocore@1.29.100"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/PyJWT@2.6.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/gunicorn@20.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/urllib3@1.26.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/certifi@2020.12.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/idna@2.10",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cffi@1.15.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/botocore@1.29.100",
+      "dependsOn": [
+        "pkg:pypi/urllib3@1.26.4",
+        "pkg:pypi/python-dateutil@2.8.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/python-dateutil@2.8.2",
+      "dependsOn": [
+        "pkg:pypi/six@1.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/six@1.16.0",
+      "dependsOn": []
+    }
+  ]
+}

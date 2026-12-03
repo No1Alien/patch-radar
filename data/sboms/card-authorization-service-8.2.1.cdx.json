@@ -1,0 +1,1339 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:b06eab58-328a-5040-971d-300fad336e88",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T11:00:07.013Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "card-authorization-service@8.2.1",
+      "name": "card-authorization-service",
+      "version": "8.2.1",
+      "supplier": {
+        "name": "Fiktive Musterbank AG",
+        "url": [
+          "https://www.musterbank.example"
+        ],
+        "contact": [
+          {
+            "name": "Tobias Musterfrau",
+            "email": "card-payments@musterbank.example",
+            "phone": "+49 30 0000000"
+          }
+        ]
+      },
+      "author": "Tobias Musterfrau",
+      "publisher": "Fiktive Musterbank AG",
+      "description": "card-authorization-service (Team Kartenzahlungen) der Fiktive Musterbank AG – fiktive Testdaten.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.musterbank.example/produkte/card-payments"
+        },
+        {
+          "type": "vcs",
+          "url": "https://git.musterbank.example/card-payments"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://jira.musterbank.example/projects/CARD-PAYMENTS"
+        },
+        {
+          "type": "security-contact",
+          "url": "mailto:security@musterbank.example"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:data-origin",
+          "value": "fictional-test-data"
+        },
+        {
+          "name": "cgi:business-process:rank",
+          "value": "1"
+        },
+        {
+          "name": "cgi:business-process:name",
+          "value": "Payments & Transaction Processing"
+        },
+        {
+          "name": "cgi:business-process:description",
+          "value": "Processing transfers, direct debits, card payments, cash transactions, clearing and settlement."
+        },
+        {
+          "name": "cgi:maintenance-window",
+          "value": "Sunday 01:00-05:00 Europe/Berlin"
+        },
+        {
+          "name": "cgi:responsible-team",
+          "value": "Team Kartenzahlungen"
+        },
+        {
+          "name": "cgi:responsible-team:contact",
+          "value": "card-payments@musterbank.example"
+        },
+        {
+          "name": "cgi:internet-reachability",
+          "value": "false"
+        },
+        {
+          "name": "cgi:internet-reachability:scope",
+          "value": "Partner"
+        },
+        {
+          "name": "cgi:environment",
+          "value": "production"
+        },
+        {
+          "name": "cgi:last-patch-date",
+          "value": "2026-10-04"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "Tobias Musterfrau",
+        "email": "card-payments@musterbank.example",
+        "phone": "+49 30 0000000"
+      }
+    ],
+    "manufacture": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Tobias Musterfrau",
+          "email": "card-payments@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Tobias Musterfrau",
+          "email": "card-payments@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "tools": [
+      {
+        "vendor": "sbom-enrich",
+        "name": "enrich.py",
+        "version": "1.0"
+      }
+    ],
+    "properties": [
+      {
+        "name": "sbom:data-origin",
+        "value": "fictional-test-data"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-web@5.3.27",
+      "name": "spring-web",
+      "version": "5.3.27",
+      "purl": "pkg:maven/org.springframework/spring-web@5.3.27",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.springframework",
+      "cpe": "cpe:2.3:a:vmware:spring_framework:5.3.27:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Spring IO",
+        "url": [
+          "https://spring.io/projects/spring-framework"
+        ],
+        "contact": [
+          {
+            "name": "Juergen Hoeller"
+          }
+        ]
+      },
+      "author": "Juergen Hoeller",
+      "publisher": "Spring IO",
+      "description": "Spring Web",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.springframework:spring-web:5.3.27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-jdbc@5.3.27",
+      "name": "spring-jdbc",
+      "version": "5.3.27",
+      "purl": "pkg:maven/org.springframework/spring-jdbc@5.3.27",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.springframework",
+      "cpe": "cpe:2.3:a:vmware:spring_framework:5.3.27:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Spring IO",
+        "url": [
+          "https://spring.io/projects/spring-framework"
+        ],
+        "contact": [
+          {
+            "name": "Juergen Hoeller"
+          }
+        ]
+      },
+      "author": "Juergen Hoeller",
+      "publisher": "Spring IO",
+      "description": "Spring JDBC",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.springframework:spring-jdbc:5.3.27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+      "name": "jackson-databind",
+      "version": "2.15.2",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.fasterxml.jackson.core",
+      "cpe": "cpe:2.3:a:fasterxml:jackson-databind:2.15.2:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "FasterXML",
+        "url": [
+          "http://fasterxml.com/"
+        ],
+        "contact": [
+          {
+            "name": "Tatu Saloranta"
+          }
+        ]
+      },
+      "author": "Tatu Saloranta",
+      "publisher": "FasterXML",
+      "description": "General data-binding functionality for Jackson: works on core streaming API",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/FasterXML/jackson-databind"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/FasterXML/${project.artifactId}/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.fasterxml.jackson.core:jackson-databind:2.15.2; com.fasterxml.jackson:jackson-base:2.15.2; com.fasterxml.jackson:jackson-bom:2.15.2; com.fasterxml.jackson:jackson-parent:2.15; com.fasterxml:oss-parent:50"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1",
+      "name": "log4j-core",
+      "version": "2.17.1",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.apache.logging.log4j",
+      "cpe": "cpe:2.3:a:apache:log4j:2.17.1:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "The Apache Software Foundation",
+        "url": [
+          "https://www.apache.org/"
+        ],
+        "contact": [
+          {
+            "name": "Ralph Goers"
+          },
+          {
+            "name": "Gary Gregory"
+          },
+          {
+            "name": "Scott Deboy"
+          },
+          {
+            "name": "Remko Popma"
+          },
+          {
+            "name": "Nick Williams"
+          },
+          {
+            "name": "Matt Sicker"
+          },
+          {
+            "name": "Bruce Brouwer"
+          },
+          {
+            "name": "Mikael Ståldal"
+          },
+          {
+            "name": "Carter Kozak"
+          },
+          {
+            "name": "Volkan Yazıcı"
+          }
+        ]
+      },
+      "author": "Ralph Goers, Gary Gregory, Scott Deboy, Remko Popma, Nick Williams, Matt Sicker, Bruce Brouwer, Mikael Ståldal, Carter Kozak, Volkan Yazıcı",
+      "publisher": "The Apache Software Foundation",
+      "description": "The Apache Log4j Implementation",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://logging.apache.org/log4j/2.x/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://gitbox.apache.org/repos/asf?p=logging-log4j2"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://issues.apache.org/jira/browse/LOG4J2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.apache.logging.log4j:log4j-core:2.17.1; org.apache.logging.log4j:log4j:2.17.1; org.apache.logging:logging-parent:3; org.apache:apache:23"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.kafka/kafka-clients@3.5.1",
+      "name": "kafka-clients",
+      "version": "3.5.1",
+      "purl": "pkg:maven/org.apache.kafka/kafka-clients@3.5.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.apache.kafka",
+      "cpe": "cpe:2.3:a:apache:kafka:3.5.1:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://kafka.apache.org"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.apache.kafka:kafka-clients:3.5.1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.70",
+      "name": "bcprov-jdk15on",
+      "version": "1.70",
+      "purl": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.70",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "group": "org.bouncycastle",
+      "cpe": "cpe:2.3:a:bouncycastle:bouncy_castle_for_java:1.70:*:*:*:*:*:*:*",
+      "author": "The Legion of the Bouncy Castle Inc.",
+      "description": "The Bouncy Castle Crypto package is a Java implementation of cryptographic algorithms. This jar contains JCE provider and lightweight API for the Bouncy Castle Cryptography APIs for JDK 1.5 and up.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.bouncycastle.org/java.html"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/bcgit/bc-java"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/bcgit/bc-java/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.bouncycastle:bcprov-jdk15on:1.70"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+      "name": "HikariCP",
+      "version": "5.0.1",
+      "purl": "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.zaxxer",
+      "supplier": {
+        "name": "Zaxxer.com",
+        "url": [
+          "https://github.com/brettwooldridge"
+        ],
+        "contact": [
+          {
+            "name": "Brett Wooldridge"
+          }
+        ]
+      },
+      "author": "Brett Wooldridge",
+      "publisher": "Zaxxer.com",
+      "description": "Ultimate JDBC Connection Pool",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/brettwooldridge/HikariCP"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/brettwooldridge/HikariCP"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.zaxxer:HikariCP:5.0.1; org.sonatype.oss:oss-parent:9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.postgresql/postgresql@42.6.0",
+      "name": "postgresql",
+      "version": "42.6.0",
+      "purl": "pkg:maven/org.postgresql/postgresql@42.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "group": "org.postgresql",
+      "cpe": "cpe:2.3:a:postgresql:postgresql_jdbc:42.6.0:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "PostgreSQL Global Development Group",
+        "url": [
+          "https://jdbc.postgresql.org/"
+        ],
+        "contact": [
+          {
+            "name": "Dave Cramer"
+          },
+          {
+            "name": "Kris Jurka"
+          },
+          {
+            "name": "Oliver Jowett"
+          },
+          {
+            "name": "Craig Ringer"
+          },
+          {
+            "name": "Vladimir Sitnikov"
+          },
+          {
+            "name": "Brett Okken"
+          }
+        ]
+      },
+      "author": "Dave Cramer, Kris Jurka, Oliver Jowett, Craig Ringer, Vladimir Sitnikov, Brett Okken",
+      "publisher": "PostgreSQL Global Development Group",
+      "description": "PostgreSQL JDBC Driver Postgresql",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://jdbc.postgresql.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/pgjdbc/pgjdbc"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pgjdbc/pgjdbc/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.postgresql:postgresql:42.6.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.13.0",
+      "name": "commons-lang3",
+      "version": "3.13.0",
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.13.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.apache.commons",
+      "supplier": {
+        "name": "The Apache Software Foundation",
+        "url": [
+          "https://www.apache.org/"
+        ],
+        "contact": [
+          {
+            "name": "Daniel Rall"
+          },
+          {
+            "name": "Stephen Colebourne"
+          },
+          {
+            "name": "Henri Yandell"
+          },
+          {
+            "name": "Steven Caswell"
+          },
+          {
+            "name": "Robert Burrell Donkin"
+          },
+          {
+            "name": "Gary Gregory"
+          },
+          {
+            "name": "Fredrik Westermarck"
+          },
+          {
+            "name": "James Carman"
+          },
+          {
+            "name": "Niall Pemberton"
+          },
+          {
+            "name": "Matt Benson"
+          },
+          {
+            "name": "Joerg Schaible"
+          },
+          {
+            "name": "Oliver Heger"
+          },
+          {
+            "name": "Paul Benedict"
+          },
+          {
+            "name": "Benedikt Ritter"
+          },
+          {
+            "name": "Duncan Jones"
+          },
+          {
+            "name": "Loic Guibert"
+          },
+          {
+            "name": "Rob Tompkins"
+          }
+        ]
+      },
+      "author": "Daniel Rall, Stephen Colebourne, Henri Yandell, Steven Caswell, Robert Burrell Donkin, Gary Gregory, Fredrik Westermarck, James Carman, Niall Pemberton, Matt Benson, Joerg Schaible, Oliver Heger, Paul Benedict, Benedikt Ritter, Duncan Jones, Loic Guibert, Rob Tompkins",
+      "publisher": "The Apache Software Foundation",
+      "description": "Apache Commons Lang, a package of Java utility classes for the classes that are in java.lang's hierarchy, or are considered to be so standard as to justify existence in java.lang.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://commons.apache.org/proper/commons-lang/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://gitbox.apache.org/repos/asf?p=commons-lang"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://issues.apache.org/jira/browse/LANG"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.apache.commons:commons-lang3:3.13.0; org.apache.commons:commons-parent:58; org.apache:apache:29"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.thoughtworks.xstream/xstream@1.4.19",
+      "name": "xstream",
+      "version": "1.4.19",
+      "purl": "pkg:maven/com.thoughtworks.xstream/xstream@1.4.19",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "group": "com.thoughtworks.xstream",
+      "cpe": "cpe:2.3:a:xstream_project:xstream:1.4.19:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "XStream",
+        "url": [
+          "http://x-stream.github.io"
+        ],
+        "contact": [
+          {
+            "name": "XStream Committers"
+          }
+        ]
+      },
+      "author": "XStream Committers",
+      "publisher": "XStream",
+      "description": "XStream is a serialization library from Java objects to XML and back.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://x-stream.github.io"
+        },
+        {
+          "type": "vcs",
+          "url": "http://github.com/x-stream/xstream"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/x-stream/xstream/issues/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.thoughtworks.xstream:xstream:1.4.19; com.thoughtworks.xstream:xstream-parent:1.4.19"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-beans@5.3.27",
+      "name": "spring-beans",
+      "version": "5.3.27",
+      "purl": "pkg:maven/org.springframework/spring-beans@5.3.27",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.springframework",
+      "cpe": "cpe:2.3:a:vmware:spring_framework:5.3.27:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Spring IO",
+        "url": [
+          "https://spring.io/projects/spring-framework"
+        ],
+        "contact": [
+          {
+            "name": "Juergen Hoeller"
+          }
+        ]
+      },
+      "author": "Juergen Hoeller",
+      "publisher": "Spring IO",
+      "description": "Spring Beans",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.springframework:spring-beans:5.3.27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-core@5.3.27",
+      "name": "spring-core",
+      "version": "5.3.27",
+      "purl": "pkg:maven/org.springframework/spring-core@5.3.27",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.springframework",
+      "cpe": "cpe:2.3:a:vmware:spring_framework:5.3.27:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Spring IO",
+        "url": [
+          "https://spring.io/projects/spring-framework"
+        ],
+        "contact": [
+          {
+            "name": "Juergen Hoeller"
+          }
+        ]
+      },
+      "author": "Juergen Hoeller",
+      "publisher": "Spring IO",
+      "description": "Spring Core",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.springframework:spring-core:5.3.27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-jcl@5.3.27",
+      "name": "spring-jcl",
+      "version": "5.3.27",
+      "purl": "pkg:maven/org.springframework/spring-jcl@5.3.27",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.springframework",
+      "supplier": {
+        "name": "Spring IO",
+        "url": [
+          "https://spring.io/projects/spring-framework"
+        ],
+        "contact": [
+          {
+            "name": "Juergen Hoeller"
+          }
+        ]
+      },
+      "author": "Juergen Hoeller",
+      "publisher": "Spring IO",
+      "description": "Spring Commons Logging Bridge",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.springframework:spring-jcl:5.3.27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-tx@5.3.27",
+      "name": "spring-tx",
+      "version": "5.3.27",
+      "purl": "pkg:maven/org.springframework/spring-tx@5.3.27",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.springframework",
+      "cpe": "cpe:2.3:a:vmware:spring_framework:5.3.27:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "Spring IO",
+        "url": [
+          "https://spring.io/projects/spring-framework"
+        ],
+        "contact": [
+          {
+            "name": "Juergen Hoeller"
+          }
+        ]
+      },
+      "author": "Juergen Hoeller",
+      "publisher": "Spring IO",
+      "description": "Spring Transaction",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.springframework:spring-tx:5.3.27"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+      "name": "jackson-annotations",
+      "version": "2.15.2",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.fasterxml.jackson.core",
+      "supplier": {
+        "name": "FasterXML",
+        "url": [
+          "http://fasterxml.com/"
+        ],
+        "contact": [
+          {
+            "name": "Tatu Saloranta"
+          }
+        ]
+      },
+      "author": "Tatu Saloranta",
+      "publisher": "FasterXML",
+      "description": "Core annotations used for value types, used by Jackson data binding package.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/FasterXML/jackson-annotations"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/FasterXML/${project.artifactId}/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.fasterxml.jackson.core:jackson-annotations:2.15.2; com.fasterxml.jackson:jackson-parent:2.15; com.fasterxml:oss-parent:50"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+      "name": "jackson-core",
+      "version": "2.15.2",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "com.fasterxml.jackson.core",
+      "supplier": {
+        "name": "FasterXML",
+        "url": [
+          "http://fasterxml.com/"
+        ],
+        "contact": [
+          {
+            "name": "Tatu Saloranta"
+          }
+        ]
+      },
+      "author": "Tatu Saloranta",
+      "publisher": "FasterXML",
+      "description": "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson-core"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/FasterXML/jackson-core"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/FasterXML/${project.artifactId}/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "com.fasterxml.jackson.core:jackson-core:2.15.2; com.fasterxml.jackson:jackson-base:2.15.2; com.fasterxml.jackson:jackson-bom:2.15.2; com.fasterxml.jackson:jackson-parent:2.15; com.fasterxml:oss-parent:50"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1",
+      "name": "log4j-api",
+      "version": "2.17.1",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "group": "org.apache.logging.log4j",
+      "cpe": "cpe:2.3:a:apache:log4j:2.17.1:*:*:*:*:*:*:*",
+      "supplier": {
+        "name": "The Apache Software Foundation",
+        "url": [
+          "https://www.apache.org/"
+        ],
+        "contact": [
+          {
+            "name": "Ralph Goers"
+          },
+          {
+            "name": "Gary Gregory"
+          },
+          {
+            "name": "Scott Deboy"
+          },
+          {
+            "name": "Remko Popma"
+          },
+          {
+            "name": "Nick Williams"
+          },
+          {
+            "name": "Matt Sicker"
+          },
+          {
+            "name": "Bruce Brouwer"
+          },
+          {
+            "name": "Mikael Ståldal"
+          },
+          {
+            "name": "Carter Kozak"
+          },
+          {
+            "name": "Volkan Yazıcı"
+          }
+        ]
+      },
+      "author": "Ralph Goers, Gary Gregory, Scott Deboy, Remko Popma, Nick Williams, Matt Sicker, Bruce Brouwer, Mikael Ståldal, Carter Kozak, Volkan Yazıcı",
+      "publisher": "The Apache Software Foundation",
+      "description": "The Apache Log4j API",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://logging.apache.org/log4j/2.x/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://gitbox.apache.org/repos/asf?p=logging-log4j2"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://issues.apache.org/jira/browse/LOG4J2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.apache.logging.log4j:log4j-api:2.17.1; org.apache.logging.log4j:log4j:2.17.1; org.apache.logging:logging-parent:3; org.apache:apache:23"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "name": "slf4j-api",
+      "version": "2.0.7",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "group": "org.slf4j",
+      "supplier": {
+        "name": "QOS.ch",
+        "url": [
+          "http://www.qos.ch"
+        ],
+        "contact": [
+          {
+            "name": "Ceki Gulcu"
+          }
+        ]
+      },
+      "author": "Ceki Gulcu",
+      "publisher": "QOS.ch",
+      "description": "The slf4j API",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.slf4j.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/qos-ch/slf4j"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.slf4j:slf4j-api:2.0.7; org.slf4j:slf4j-parent:2.0.7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.checkerframework/checker-qual@3.31.0",
+      "name": "checker-qual",
+      "version": "3.31.0",
+      "purl": "pkg:maven/org.checkerframework/checker-qual@3.31.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "group": "org.checkerframework",
+      "author": "Michael Ernst, Suzanne Millstein",
+      "description": "checker-qual contains annotations (type qualifiers) that a programmer writes to specify Java code for type-checking by the Checker Framework.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://checkerframework.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/typetools/checker-framework"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "maven-central-pom"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "org.checkerframework:checker-qual:3.31.0"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "card-authorization-service@8.2.1",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-web@5.3.27",
+        "pkg:maven/org.springframework/spring-jdbc@5.3.27",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+        "pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1",
+        "pkg:maven/org.apache.kafka/kafka-clients@3.5.1",
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.70",
+        "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+        "pkg:maven/org.postgresql/postgresql@42.6.0",
+        "pkg:maven/org.apache.commons/commons-lang3@3.13.0",
+        "pkg:maven/com.thoughtworks.xstream/xstream@1.4.19"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-web@5.3.27",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-beans@5.3.27",
+        "pkg:maven/org.springframework/spring-core@5.3.27"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-jdbc@5.3.27",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-tx@5.3.27",
+        "pkg:maven/org.springframework/spring-beans@5.3.27",
+        "pkg:maven/org.springframework/spring-core@5.3.27"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.kafka/kafka-clients@3.5.1",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.70",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.postgresql/postgresql@42.6.0",
+      "dependsOn": [
+        "pkg:maven/org.checkerframework/checker-qual@3.31.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.13.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.thoughtworks.xstream/xstream@1.4.19",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-beans@5.3.27",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@5.3.27"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-core@5.3.27",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-jcl@5.3.27"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-jcl@5.3.27",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-tx@5.3.27",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@5.3.27",
+        "pkg:maven/org.springframework/spring-beans@5.3.27"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.checkerframework/checker-qual@3.31.0",
+      "dependsOn": []
+    }
+  ]
+}

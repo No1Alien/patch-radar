@@ -1,0 +1,147 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:7c9e6679-7425-40de-944b-e07fc1f90ae7",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-03T13:30:00Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "demo-match-portal@1.0.0",
+      "name": "demo-match-portal",
+      "version": "1.0.0",
+      "supplier": {
+        "name": "Fiktive Musterbank AG"
+      },
+      "author": "Security Demo Team",
+      "description": "Demo CycloneDX SBOM with components matching live CVEs in the current feed.",
+      "properties": [
+        {
+          "name": "cgi:business-process:rank",
+          "value": "1"
+        },
+        {
+          "name": "cgi:business-process:name",
+          "value": "Customer Portal & Public Web Services"
+        },
+        {
+          "name": "cgi:maintenance-window",
+          "value": "Sunday 01:00-04:00 Europe/Berlin"
+        },
+        {
+          "name": "cgi:responsible-team",
+          "value": "Team Digital Channels"
+        },
+        {
+          "name": "cgi:internet-reachability",
+          "value": "true"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.camel/camel-core@4.18.2",
+      "name": "Apache Camel",
+      "version": "4.18.2",
+      "supplier": {
+        "name": "Apache Software Foundation"
+      },
+      "purl": "pkg:maven/org.apache.camel/camel-core@4.18.2",
+      "cpe": "cpe:2.3:a:apache_software_foundation:apache_camel:4.18.2:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "drupal-core@11.4.10",
+      "name": "Core",
+      "version": "11.4.10",
+      "supplier": {
+        "name": "Drupal"
+      },
+      "cpe": "cpe:2.3:a:drupal:core:11.4.10:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "osgeo-geoserver@2.25.0",
+      "name": "GeoServer",
+      "version": "2.25.0",
+      "supplier": {
+        "name": "OSGeo"
+      },
+      "cpe": "cpe:2.3:a:osgeo:geoserver:2.25.0:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "mitel-micollab@10.3.0.10",
+      "name": "MiCollab",
+      "version": "10.3.0.10",
+      "supplier": {
+        "name": "Mitel"
+      },
+      "cpe": "cpe:2.3:a:mitel:micollab:10.3.0.10:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "id": "Proprietary"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "typo3-cms@13.4.20",
+      "name": "TYPO3 CMS",
+      "version": "13.4.20",
+      "supplier": {
+        "name": "TYPO3"
+      },
+      "cpe": "cpe:2.3:a:typo3:typo3_cms:13.4.20:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "signalwire-freeswitch@1.10.12",
+      "name": "FreeSwitch",
+      "version": "1.10.12",
+      "supplier": {
+        "name": "SignalWire"
+      },
+      "cpe": "cpe:2.3:a:signalwire:freeswitch:1.10.12:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-1.1"
+          }
+        }
+      ]
+    }
+  ]
+}

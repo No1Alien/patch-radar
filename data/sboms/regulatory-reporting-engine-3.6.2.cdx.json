@@ -1,0 +1,1061 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:c325aedd-05d3-5eea-a5ff-3aad00f388ad",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T11:02:06.234Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "regulatory-reporting-engine@3.6.2",
+      "name": "regulatory-reporting-engine",
+      "version": "3.6.2",
+      "supplier": {
+        "name": "Fiktive Musterbank AG",
+        "url": [
+          "https://www.musterbank.example"
+        ],
+        "contact": [
+          {
+            "name": "Thomas Demo",
+            "email": "reg-reporting@musterbank.example",
+            "phone": "+49 30 0000000"
+          }
+        ]
+      },
+      "author": "Thomas Demo",
+      "publisher": "Fiktive Musterbank AG",
+      "description": "regulatory-reporting-engine (Team Meldewesen) der Fiktive Musterbank AG – fiktive Testdaten.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.musterbank.example/produkte/reg-reporting"
+        },
+        {
+          "type": "vcs",
+          "url": "https://git.musterbank.example/reg-reporting"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://jira.musterbank.example/projects/REG-REPORTING"
+        },
+        {
+          "type": "security-contact",
+          "url": "mailto:security@musterbank.example"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:data-origin",
+          "value": "fictional-test-data"
+        },
+        {
+          "name": "cgi:business-process:rank",
+          "value": "8"
+        },
+        {
+          "name": "cgi:business-process:name",
+          "value": "Financial Accounting & Reporting"
+        },
+        {
+          "name": "cgi:business-process:description",
+          "value": "General ledger, bookkeeping, reconciliation, financial statements, tax and internal reporting."
+        },
+        {
+          "name": "cgi:maintenance-window",
+          "value": "Saturday 02:00-06:00 Europe/Berlin"
+        },
+        {
+          "name": "cgi:responsible-team",
+          "value": "Team Meldewesen"
+        },
+        {
+          "name": "cgi:responsible-team:contact",
+          "value": "reg-reporting@musterbank.example"
+        },
+        {
+          "name": "cgi:internet-reachability",
+          "value": "false"
+        },
+        {
+          "name": "cgi:internet-reachability:scope",
+          "value": "Internal"
+        },
+        {
+          "name": "cgi:environment",
+          "value": "disaster-recovery"
+        },
+        {
+          "name": "cgi:last-patch-date",
+          "value": "2026-10-11"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "Thomas Demo",
+        "email": "reg-reporting@musterbank.example",
+        "phone": "+49 30 0000000"
+      }
+    ],
+    "manufacture": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Thomas Demo",
+          "email": "reg-reporting@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "Fiktive Musterbank AG",
+      "url": [
+        "https://www.musterbank.example"
+      ],
+      "contact": [
+        {
+          "name": "Thomas Demo",
+          "email": "reg-reporting@musterbank.example",
+          "phone": "+49 30 0000000"
+        }
+      ]
+    },
+    "tools": [
+      {
+        "vendor": "sbom-enrich",
+        "name": "enrich.py",
+        "version": "1.0"
+      }
+    ],
+    "properties": [
+      {
+        "name": "sbom:data-origin",
+        "value": "fictional-test-data"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pandas@2.0.3",
+      "name": "pandas",
+      "version": "2.0.3",
+      "purl": "pkg:pypi/pandas@2.0.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:pandas:pandas:2.0.3:*:*:*:*:*:*:*",
+      "description": "Powerful data structures for data analysis, time series, and statistics",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pandas/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/pandas-dev/pandas"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/pandas/2.0.3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/numpy@1.25.1",
+      "name": "numpy",
+      "version": "1.25.1",
+      "purl": "pkg:pypi/numpy@1.25.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:numpy:numpy:1.25.1:*:*:*:*:*:*:*",
+      "author": "Travis E. Oliphant et al.",
+      "description": "Fundamental package for array computing in Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.numpy.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/numpy/numpy"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/numpy/numpy/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/numpy/1.25.1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openpyxl@3.1.2",
+      "name": "openpyxl",
+      "version": "3.1.2",
+      "purl": "pkg:pypi/openpyxl@3.1.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "See AUTHORS",
+      "description": "A Python library to read/write Excel 2010 xlsx/xlsm files",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://openpyxl.readthedocs.io"
+        },
+        {
+          "type": "vcs",
+          "url": "https://foss.heptapod.net/openpyxl/openpyxl"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://foss.heptapod.net/openpyxl/openpyxl/-/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/openpyxl/3.1.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/reportlab@4.0.4",
+      "name": "reportlab",
+      "version": "4.0.4",
+      "purl": "pkg:pypi/reportlab@4.0.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:reportlab:reportlab:4.0.4:*:*:*:*:*:*:*",
+      "author": "Andy Robinson, Robin Becker, the ReportLab team, the community",
+      "description": "The Reportlab Toolkit",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.reportlab.com/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/reportlab/4.0.4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/lxml@4.9.3",
+      "name": "lxml",
+      "version": "4.9.3",
+      "purl": "pkg:pypi/lxml@4.9.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:lxml:lxml:4.9.3:*:*:*:*:*:*:*",
+      "author": "lxml dev team",
+      "description": "Powerful and Pythonic XML processing library combining libxml2/libxslt with the ElementTree API.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://lxml.de/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/lxml/lxml"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/lxml/4.9.3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/SQLAlchemy@2.0.19",
+      "name": "SQLAlchemy",
+      "version": "2.0.19",
+      "purl": "pkg:pypi/SQLAlchemy@2.0.19",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:sqlalchemy:sqlalchemy:2.0.19:*:*:*:*:*:*:*",
+      "author": "Mike Bayer",
+      "description": "Database Abstraction Library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.sqlalchemy.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/sqlalchemy/sqlalchemy/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/sqlalchemy/sqlalchemy/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/SQLAlchemy/2.0.19"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/psycopg2-binary@2.9.6",
+      "name": "psycopg2-binary",
+      "version": "2.9.6",
+      "purl": "pkg:pypi/psycopg2-binary@2.9.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-only"
+          }
+        }
+      ],
+      "author": "Federico Di Gregorio",
+      "description": "psycopg2 - Python-PostgreSQL Database Adapter",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://psycopg.org/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/psycopg/psycopg2"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/psycopg/psycopg2/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/psycopg2-binary/2.9.6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/Jinja2@3.1.2",
+      "name": "Jinja2",
+      "version": "3.1.2",
+      "purl": "pkg:pypi/Jinja2@3.1.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:palletsprojects:jinja:3.1.2:*:*:*:*:*:*:*",
+      "author": "Armin Ronacher",
+      "description": "A very fast and expressive template engine.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://palletsprojects.com/p/jinja/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/pallets/jinja/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pallets/jinja/issues/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/Jinja2/3.1.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/PyYAML@6.0.1",
+      "name": "PyYAML",
+      "version": "6.0.1",
+      "purl": "pkg:pypi/PyYAML@6.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:pyyaml:pyyaml:6.0.1:*:*:*:*:*:*:*",
+      "author": "Kirill Simonov",
+      "description": "YAML parser and emitter for Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyyaml.org/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/yaml/pyyaml"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/yaml/pyyaml/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/PyYAML/6.0.1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/boto3@1.28.20",
+      "name": "boto3",
+      "version": "1.28.20",
+      "purl": "pkg:pypi/boto3@1.28.20",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:amazon:boto3:1.28.20:*:*:*:*:*:*:*",
+      "author": "Amazon Web Services",
+      "description": "The AWS SDK for Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/boto/boto3"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/boto/boto3"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/boto3/1.28.20"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.31.0",
+      "name": "requests",
+      "version": "2.31.0",
+      "purl": "pkg:pypi/requests@2.31.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:python-requests:requests:2.31.0:*:*:*:*:*:*:*",
+      "author": "Kenneth Reitz",
+      "description": "Python HTTP for Humans.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://requests.readthedocs.io"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/psf/requests"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/requests/2.31.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonschema@4.18.4",
+      "name": "jsonschema",
+      "version": "4.18.4",
+      "purl": "pkg:pypi/jsonschema@4.18.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Julian Berman",
+      "description": "An implementation of JSON Schema validation for Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python-jsonschema/jsonschema"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-jsonschema/jsonschema"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/python-jsonschema/jsonschema/issues/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/jsonschema/4.18.4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-dateutil@2.8.2",
+      "name": "python-dateutil",
+      "version": "2.8.2",
+      "purl": "pkg:pypi/python-dateutil@2.8.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "author": "Gustavo Niemeyer",
+      "description": "Extensions to the standard Python datetime module",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/dateutil/dateutil"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/dateutil/dateutil"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/python-dateutil/2.8.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/six@1.16.0",
+      "name": "six",
+      "version": "1.16.0",
+      "purl": "pkg:pypi/six@1.16.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Benjamin Peterson",
+      "description": "Python 2 and 3 compatibility utilities",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/benjaminp/six"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/benjaminp/six"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/six/1.16.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pytz@2023.3",
+      "name": "pytz",
+      "version": "2023.3",
+      "purl": "pkg:pypi/pytz@2023.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "author": "Stuart Bishop",
+      "description": "World timezone definitions, modern and historical",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://pythonhosted.org/pytz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/pytz/2023.3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/Pillow@10.0.0",
+      "name": "Pillow",
+      "version": "10.0.0",
+      "purl": "pkg:pypi/Pillow@10.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "HPND"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:python:pillow:10.0.0:*:*:*:*:*:*:*",
+      "author": "Jeffrey A. Clark (Alex)",
+      "description": "Python Imaging Library (Fork)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://python-pillow.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-pillow/Pillow"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/Pillow/10.0.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/MarkupSafe@2.1.3",
+      "name": "MarkupSafe",
+      "version": "2.1.3",
+      "purl": "pkg:pypi/MarkupSafe@2.1.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "author": "Pallets",
+      "description": "Safely add untrusted strings to HTML/XML markup.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://palletsprojects.com/p/markupsafe/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/pallets/markupsafe/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pallets/markupsafe/issues/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/MarkupSafe/2.1.3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/botocore@1.31.20",
+      "name": "botocore",
+      "version": "1.31.20",
+      "purl": "pkg:pypi/botocore@1.31.20",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "author": "Amazon Web Services",
+      "description": "Low-level, data-driven core of boto 3.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/boto/botocore"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/boto/botocore"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/botocore/1.31.20"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/urllib3@2.0.4",
+      "name": "urllib3",
+      "version": "2.0.4",
+      "purl": "pkg:pypi/urllib3@2.0.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:python:urllib3:2.0.4:*:*:*:*:*:*:*",
+      "description": "HTTP library with thread-safe connection pooling, file post, and more.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/urllib3/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/urllib3/urllib3"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/urllib3/urllib3/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/urllib3/2.0.4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2023.7.22",
+      "name": "certifi",
+      "version": "2023.7.22",
+      "purl": "pkg:pypi/certifi@2023.7.22",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ],
+      "author": "Kenneth Reitz",
+      "description": "Python package for providing Mozilla's CA Bundle.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/certifi/python-certifi"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/certifi/python-certifi"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/certifi/2023.7.22"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@3.4",
+      "name": "idna",
+      "version": "3.4",
+      "purl": "pkg:pypi/idna@3.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Internationalized Domain Names in Applications (IDNA)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/idna/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/kjd/idna"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/kjd/idna/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:enrichment:source",
+          "value": "pypi-registry"
+        },
+        {
+          "name": "sbom:enrichment:checked-against",
+          "value": "pypi.org/pypi/idna/3.4"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "regulatory-reporting-engine@3.6.2",
+      "dependsOn": [
+        "pkg:pypi/pandas@2.0.3",
+        "pkg:pypi/numpy@1.25.1",
+        "pkg:pypi/openpyxl@3.1.2",
+        "pkg:pypi/reportlab@4.0.4",
+        "pkg:pypi/lxml@4.9.3",
+        "pkg:pypi/SQLAlchemy@2.0.19",
+        "pkg:pypi/psycopg2-binary@2.9.6",
+        "pkg:pypi/Jinja2@3.1.2",
+        "pkg:pypi/PyYAML@6.0.1",
+        "pkg:pypi/boto3@1.28.20",
+        "pkg:pypi/requests@2.31.0",
+        "pkg:pypi/jsonschema@4.18.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pandas@2.0.3",
+      "dependsOn": [
+        "pkg:pypi/numpy@1.25.1",
+        "pkg:pypi/python-dateutil@2.8.2",
+        "pkg:pypi/pytz@2023.3"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/numpy@1.25.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/openpyxl@3.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/reportlab@4.0.4",
+      "dependsOn": [
+        "pkg:pypi/Pillow@10.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/lxml@4.9.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/SQLAlchemy@2.0.19",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/psycopg2-binary@2.9.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/Jinja2@3.1.2",
+      "dependsOn": [
+        "pkg:pypi/MarkupSafe@2.1.3"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/PyYAML@6.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/boto3@1.28.20",
+      "dependsOn": [
+        "pkg:pypi/botocore@1.31.20"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/requests@2.31.0",
+      "dependsOn": [
+        "pkg:pypi/urllib3@2.0.4",
+        "pkg:pypi/certifi@2023.7.22",
+        "pkg:pypi/idna@3.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jsonschema@4.18.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/python-dateutil@2.8.2",
+      "dependsOn": [
+        "pkg:pypi/six@1.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/six@1.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pytz@2023.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/Pillow@10.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/MarkupSafe@2.1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/botocore@1.31.20",
+      "dependsOn": [
+        "pkg:pypi/urllib3@2.0.4",
+        "pkg:pypi/python-dateutil@2.8.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/urllib3@2.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/certifi@2023.7.22",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/idna@3.4",
+      "dependsOn": []
+    }
+  ]
+}

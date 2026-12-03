@@ -1,0 +1,73 @@
+# Bridge-free Compose file for rootless Podman environments where
+# `netavark: create bridge` fails with `Operation not supported (os error 95)`.
+#
+# Usage:
+#   podman compose -f compose.podman.yml up --build
+#   # or:
+#   podman-compose -f compose.podman.yml up --build
+
+services:
+  mongodb:
+    image: docker.io/library/mongo:7
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.runCommand({ ping: 1 }).ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  backend:
+    build:
+      context: .
+      dockerfile: pipeline/Dockerfile
+    restart: unless-stopped
+    network_mode: host
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    environment:
+      MONGO_URI: mongodb://127.0.0.1:27017
+      MONGO_DB: ${MONGO_DB:-patch_radar}
+      MONGO_SBOM_COLLECTION: ${MONGO_SBOM_COLLECTION:-sboms}
+      MONGO_REPORT_COLLECTION: ${MONGO_REPORT_COLLECTION:-security_reports}
+      CVE_CACHE_DIR: /data/cve_cache
+      PIPELINE_OUT_DIR: /data/output
+      PIPELINE_INTERVAL_SECONDS: ${PIPELINE_INTERVAL_SECONDS:-600}
+      PIPELINE_HOURS: ${PIPELINE_HOURS:-24}
+      PIPELINE_SKIP_INCOMPLETE: ${PIPELINE_SKIP_INCOMPLETE:-true}
+      PIPELINE_SKIP_LOW: ${PIPELINE_SKIP_LOW:-false}
+      SEED_SBOMS: ${SEED_SBOMS:-true}
+      SEED_SBOMS_DIR: /app/data/sboms
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
+      NVD_API_KEY: ${NVD_API_KEY:-}
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+    volumes:
+      - cve_cache:/data/cve_cache
+      - pipeline_output:/data/output
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    restart: unless-stopped
+    network_mode: host
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    environment:
+      MONGO_URI: mongodb://127.0.0.1:27017
+      MONGO_DB: ${MONGO_DB:-patch_radar}
+      MONGO_SBOM_COLLECTION: ${MONGO_SBOM_COLLECTION:-sboms}
+      MONGO_REPORT_COLLECTION: ${MONGO_REPORT_COLLECTION:-security_reports}
+      MONGO_TIMEOUT: ${MONGO_TIMEOUT:-30}
+
+volumes:
+  mongo_data:
+  cve_cache:
+  pipeline_output:
